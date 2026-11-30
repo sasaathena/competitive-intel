@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-11-29T08:23:17.575615",
+  "generated_at": "2026-11-30T09:31:41.732535",
   "window_days": 7,
-  "total": 189,
-  "priority_count": 45,
+  "total": 195,
+  "priority_count": 44,
   "by_system": {
-    "CRM": 79,
+    "CRM": 77,
     "TECH": 68,
-    "FBM": 27,
-    "PMS": 17
+    "PMS": 22,
+    "FBM": 29
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 49
+      "count": 48
     },
     {
       "brand": "Salesforce",
-      "count": 29
+      "count": 32
     },
     {
       "brand": "OpenTable",
-      "count": 15
+      "count": 16
     },
     {
       "brand": "Resy",
-      "count": 14
+      "count": 16
+    },
+    {
+      "brand": "Guesty",
+      "count": 7
     },
     {
       "brand": "Zoho CRM",
       "count": 6
     },
     {
-      "brand": "Guesty",
-      "count": 5
+      "brand": "Cloudbeds",
+      "count": 4
     },
     {
       "brand": "RateGain",
-      "count": 3
+      "count": 4
     },
     {
-      "brand": "Cloudbeds",
+      "brand": "tripla",
       "count": 3
     },
     {
       "brand": "SiteMinder",
-      "count": 2
-    },
-    {
-      "brand": "tripla",
       "count": 2
     }
   ],
@@ -58,55 +58,55 @@
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 59
+      "count": 60
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 17
+      "count": 20
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 16
+      "count": 18
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 7
+      "count": 12
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 3
+      "count": 5
     }
   ],
   "top_combos": [
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 59
+      "count": 51
     },
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 41
+      "count": 42
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 21
+      "count": 24
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 16
+      "count": 21
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 15
+      "count": 17
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 14
+      "count": 15
     },
     {
       "system": "TECH",
@@ -114,25 +114,25 @@
       "count": 11
     },
     {
+      "system": "CRM",
+      "type": "T02 產品架構與資料模型",
+      "count": 7
+    },
+    {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 8
+      "count": 7
     },
     {
       "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 4
-    },
-    {
-      "system": "TECH",
-      "type": "T02 產品架構與資料模型",
-      "count": 3
+      "count": 6
     }
   ],
   "top_articles": [
     {
-      "id": "art_95f9dd75b5",
-      "title": "ZoomInfo Launches monday CRM Integration Powered by GTM.AI - Business Wire",
+      "id": "art_9c77bbbaf1",
+      "title": "ZoomInfo Launches monday CRM Integration Powered by GTM.AI - Yahoo Finance",
       "score": 91,
       "source": "Monday CRM",
       "brands": [
@@ -145,12 +145,12 @@
         "T02 產品架構與資料模型"
       ],
       "date": "2026-11-23T17:28:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNUN2cWtjSGZ3TkxWNEJ4SjBDeXZsandJc09GSnc4cEVCMTMwTEdDZXRVZ2VVZHcxaXlyMDUybnl6QmRQcG5pNG1qLVVPY3V5OFV5TmIxYXRrRXhCUnBHek1OTzJMaTc0bFNRdjFBMHpsVjlzRGJSOVJDbE9CRTRjWnBCd2draFdaekJqMjVxeWtlZk15VVJ4RGozRWR0UHdWX1lDeWRSbkVIZG5GY013Q2JjS3I1Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObnZTTkhyR2tYb2huMk9JV3NTUG1zN0pGQzBnaERRYlJCWjA5czA0eDU2VFgwYnNXMTFVbkpYYkJWZlp1dXNpVlJ4bmhqNU5jbHM4QXZ4a1VqY2FyZHZtVmRralMzUkViTnliVm5md1ozNzl5dGZHWGtUY3BHYUZkRzBiMzJxdDF5c3ZDZy11eE9XX0J3MzQtX1k4b0FMS0dqb1Zhc2N3TQ?oc=5",
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 1 週發布"
     },
     {
-      "id": "art_d6fea54fbc",
-      "title": "Leverate Adds Custom Dashboards for Broker Sales Desks Two Weeks After CRM Launch - Finance Magnates",
+      "id": "art_f6ac62379d",
+      "title": "Leverate Adds Custom Dashboards for Broker Sales Desks Two Weeks After CRM Launch - TradingView",
       "score": 86,
       "source": "Monday CRM",
       "brands": [
@@ -161,53 +161,56 @@
         "U01 UI/UX 設計案例"
       ],
       "date": "2026-11-24T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVmZDMFVtc3ExN0d1ZXNfTkhXWjFncm9hQjJWVURCM09KM19HSmxHVWFWTS1NdTA1ZFQxbXBrZHlXM0RtUlBSeVkyaXUwZFdJaDVjTWtVR3dfSU9ySkhoR2ViY0wyNGtJUzh6akdGQVlqVEZkdGJ4aWJoYmJoQ0Q1SlRjdUlJM3BlUmh4ZW9haHBDTkQ1NmFaa0lqR2JwaVoyaF9yNTJWLVNTSnBjWVdwWDBseXlpVVFYVDVtNjdzYUVMTllvTTdnenBRdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN0FwTTBFTmpXN051VmI5RHd6TG9jTGJ5SjdtcGk0NXNiUXlKZnJhc2NkcG1tSmtwRFpJdFJLREw5RHRPTjZrWGN3YkxaZjZwQzVkYWp3LWdYUUh4TzJQVms2N3ZkUU9Yb3NON1lOanlMWXpoUFJvVm1aU3pCY0Z0OEpLSzltSXFlRVF0cFhUQmtJUzNwczNRMmozNnVxUF9yeEJuZFIybjZoT3hrZVhXcGw3OVlUSF95UThsQXVrY1ZRQzNMQkVvRWYwSmYwbXRXVFUycEdoM1JTWUthOWlsUw?oc=5",
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 1 週發布"
     },
     {
-      "id": "art_8c94887218",
-      "title": "AI shopping gains ground as Salesforce sees Black Friday sales hitting $83B - TradingView",
-      "score": 85,
+      "id": "art_05ac4e4600",
+      "title": "Leverate CRM introduces advanced customizable dashboards and client management capabilities - FX News Group",
+      "score": 86,
       "source": "Monday CRM",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-11-27T16:41:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXZpUnlZdFZBZ2tWVnRrbGhQNENJODBRU2p0dk1GYlZzMmUydnpMOWhSNVNCSkc2WmZSaW9YVUtkOHZaLU5uZUxscDh0eFlmNjA4SFo3NWV0cEhVcWtJRjZYZGNoZkkzbVp0ajBrOWo5ejFUWDZ5NmZJQ2U4WlZyVk1tdWtDa0FHOGdiWXlRWC1oWWFrQUxPT3Z5QVJWVHhLbXR4UWdnTG5tdEVNSHV3TnVzZGUtNDhrYmxWN05KVm4ybzZaWmNBR2lWNWdDa1hXUmc?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_bcb497ab2f",
-      "title": "Why Enterprises Need Agentic AI for Marketing - Salesforce",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-11-27T17:14:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX3p4eUZvc0RheDhQMDRrQko3RUlubVJOOC1QVF9UZlpOTWlBLW9jNWhfNmVrcnp5cmRsaHZMLVdUSk5EdUkzTVlzTWQtUC1vZl9Ja1RJeWkzcU9SNExnQ3M1eHV6TXg1czB5LTZuWHdpbnVRWndYWG9DaU9OMDlMcXo3aERGcmhE?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_eb446e6da9",
-      "title": "MOTOR Lets Aftermarket Buyers See Every Product in One Visit Through a 50-Page HubSpot Hub Built With Claude - HubSpot",
-      "score": 79,
-      "source": "HubSpot",
       "brands": [
         "HubSpot"
       ],
       "types": [
-        "A01 AI 工具與工作流"
+        "P01 競品與產品更新",
+        "U01 UI/UX 設計案例"
       ],
-      "date": "2026-11-27T06:21:12+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yVmw2T09veDFrSVBpcUVoRnc2Y2UxNVRpNjFDSXc3a2FtMGwwMF9QVF9NOTM0ZVZGekhFdVR3elliTTFqVnNkUnZrRU5ObU40SWhpNA?oc=5",
+      "date": "2026-11-24T08:05:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWM3VEN3aFZqYmtiWUJ3WVIyaDFlUnNnY3VxSW9xenI4cFhaV2ctcW5CdXRPSjBJc1lKWkk4ejhVTEpTcTdBV2ZnNDNqZUNDbXdTakZ3QVlGTlFVOXFKUVBSUkpNRHltZjhsUWdydEtqVnYxUzI1QXBRWHFIQ0gzeWo5dzhBckxkd0xCNmx1cVd6dU1YZFl3ZUtPd0tpVlpkaEhaOUYzZ203cEFVdTU1d0lHVW1MajVkMW91NEJaWUVPTjFXSUpyMUNvM0ZlM1UwWUdN?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 1 週發布"
+    },
+    {
+      "id": "art_c86caef749",
+      "title": "Secure Webhook Integrations: Building Reliable REST API and CRM Automation Systems",
+      "score": 85,
+      "source": "Medium-CRM",
+      "brands": [
+        "HubSpot"
+      ],
+      "types": [
+        "A01 AI 工具與工作流",
+        "T01 前端與 API 基礎",
+        "T02 產品架構與資料模型"
+      ],
+      "date": "2026-11-30T04:20:23+00:00",
+      "url": "https://abdulhaseeb923.medium.com/secure-webhook-integrations-building-reliable-rest-api-and-crm-automation-systems-33efa68e3ffb?source=rss------crm-5",
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_56011f79d8",
+      "title": "《數雲端》伊雲谷成立雲爍數位科技 搶攻CRM、雲端與AI整合商機 - 富聯網",
+      "score": 84,
+      "source": "Salesforce",
+      "brands": [
+        "HubSpot"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-11-30T01:43:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzh4RHQ3dFNLUnpFQ21BeVc5TGlqTk1McjJ0WXl0NjlvM0xQb1UtVzRha0t2VmFmeFhfUDZMWlRWWmw2VTRrUGsxSXFJQlJDeUdWdUFsclg1RUlzNFNzcV80NDR3VjNYcmM2ekFSVGlGeGowXzhxcXBqeUpZTUpnQndsVnh2ZExn?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
     }
   ]
 }
