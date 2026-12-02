@@ -1,122 +1,122 @@
 {
-  "generated_at": "2026-12-01T17:05:16.972038",
+  "generated_at": "2026-12-02T22:28:18.878040",
   "window_days": 7,
-  "total": 213,
-  "priority_count": 58,
+  "total": 233,
+  "priority_count": 81,
   "by_system": {
-    "CRM": 76,
-    "FBM": 34,
-    "TECH": 78,
-    "PMS": 28
+    "CRM": 90,
+    "FBM": 45,
+    "TECH": 82,
+    "PMS": 20
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 48
+      "count": 56
     },
     {
       "brand": "Salesforce",
-      "count": 32
-    },
-    {
-      "brand": "inline",
-      "count": 12
-    },
-    {
-      "brand": "OpenTable",
-      "count": 11
+      "count": 37
     },
     {
       "brand": "Resy",
-      "count": 10
+      "count": 25
     },
     {
-      "brand": "RateGain",
-      "count": 7
+      "brand": "inline",
+      "count": 16
     },
     {
-      "brand": "Guesty",
-      "count": 7
+      "brand": "Cloudbeds",
+      "count": 4
     },
     {
-      "brand": "tripla",
-      "count": 3
+      "brand": "Pipedrive",
+      "count": 4
     },
     {
       "brand": "Mews",
-      "count": 2
+      "count": 3
     },
     {
-      "brand": "roomMaster",
-      "count": 2
+      "brand": "RateGain",
+      "count": 3
+    },
+    {
+      "brand": "Guesty",
+      "count": 3
+    },
+    {
+      "brand": "Zoho CRM",
+      "count": 3
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 106
+      "count": 119
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 76
+      "count": 82
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 23
+      "count": 25
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 20
+      "count": 19
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 10
+      "count": 8
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 1
+      "count": 5
     }
   ],
   "top_combos": [
     {
-      "system": "TECH",
-      "type": "A01 AI 工具與工作流",
-      "count": 50
-    },
-    {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 48
+      "count": 53
+    },
+    {
+      "system": "TECH",
+      "type": "A01 AI 工具與工作流",
+      "count": 52
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 29
-    },
-    {
-      "system": "PMS",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 25
+      "count": 45
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 23
+      "count": 28
     },
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 19
+      "count": 20
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 18
+      "count": 16
+    },
+    {
+      "system": "PMS",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 16
     },
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 6
+      "count": 8
     },
     {
       "system": "CRM",
@@ -125,15 +125,48 @@
     },
     {
       "system": "TECH",
-      "type": "T02 產品架構與資料模型",
+      "type": "U01 UI/UX 設計案例",
       "count": 4
     }
   ],
   "top_articles": [
     {
+      "id": "art_7f7eed2687",
+      "title": "Yanolja Launches YCS API and Introduces MCP Module to Simplify Hotel Platform Connections - The Malaysian Reserve",
+      "score": 93,
+      "source": "RMS Cloud",
+      "brands": [
+        "Mews"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流",
+        "T01 前端與 API 基礎"
+      ],
+      "date": "2026-12-01T23:37:55+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2VYVkVmZGFDdXB1M3M4WU1Qc0dBNWgzWElpODZqR2dKVlpucWF0bDFMSy1wRXdRemQ2cThjRS1scEpwVWNUZlJHdE1Qb3lveHJwbWFFVDdOT0NmZlo2SXp0T2RNUV9YNWpHc0VEemVoZFY1aTVHY0p4N1dEcWtwb0hJR2ZrYTdKUUtld29ueGd3OGRuYTBwSm1Zd3NHVFhBZWlnOHFYbEZqWi1YS2M3Mmw1NWdSbnNtV2Y3c0ViXzdudEpxcldERGNxVHpvQQ?oc=5",
+      "recommendation_reason": "追蹤品牌 Mews 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_6f1585064d",
+      "title": "Salesforce與OpenAI擴大CRM及ChatGPT合作夥伴關係 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "score": 85,
+      "source": "Salesforce",
+      "brands": [
+        "HubSpot",
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-02T21:49:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWGNKNTBQbVluSHhqN1JOUHFyb0N0UjRVcmZNMEJFNTNPV1EyS1VySUsxMGNjYnBMaEk0dnRBamgzNXlXMHBlRVNjem1DcHJ5QmN0M2JsY1dEMzRHZ293cEhGWDYzOG1XRENveUdleE0?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
       "id": "art_56011f79d8",
       "title": "《數雲端》伊雲谷成立雲爍數位科技 搶攻CRM、雲端與AI整合商機 - 富聯網",
-      "score": 84,
+      "score": 82,
       "source": "Salesforce",
       "brands": [
         "HubSpot"
@@ -146,23 +179,8 @@
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_8c94887218",
-      "title": "AI shopping gains ground as Salesforce sees Black Friday sales hitting $83B - TradingView",
-      "score": 81,
-      "source": "Monday CRM",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-11-27T16:41:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXZpUnlZdFZBZ2tWVnRrbGhQNENJODBRU2p0dk1GYlZzMmUydnpMOWhSNVNCSkc2WmZSaW9YVUtkOHZaLU5uZUxscDh0eFlmNjA4SFo3NWV0cEhVcWtJRjZYZGNoZkkzbVp0ajBrOWo5ejFUWDZ5NmZJQ2U4WlZyVk1tdWtDa0FHOGdiWXlRWC1oWWFrQUxPT3Z5QVJWVHhLbXR4UWdnTG5tdEVNSHV3TnVzZGUtNDhrYmxWN05KVm4ybzZaWmNBR2lWNWdDa1hXUmc?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
-    },
-    {
-      "id": "art_1cbccd9f79",
-      "title": "富國銀行：將Salesforce目標價下調至215美元 - TradingView",
+      "id": "art_de61443ecb",
+      "title": "Salesforce Q3 earnings: What to expect - TradingView",
       "score": 81,
       "source": "Monday CRM",
       "brands": [
@@ -171,28 +189,13 @@
       "types": [
         "U02 UX 研究與設計趨勢"
       ],
-      "date": "2026-11-30T11:41:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hQXNzclRWSEh1bnE4YjFaTFVFZjN2cDk2TExTZHJibVhTekg5VzZreFFtNTlieUVKOVFBTTFVZFdQc1hCZDgxdFJSNjF4azBtMEhnR2FGSFlCeVdjTzVPUUd5Y3ozT1d1bjVn?oc=5",
+      "date": "2026-12-01T07:07:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGxIN2Q3ZVZDTnVUdFlGM1ZmNWZaN3lmLV8zSTdDZzNXODBMcmxSaWNMbWsxSzRhWUgwVU9iV055NDhoWjlMemRJUWxnc1JCS1JwNVdkR1lGQWUwZUFITm5aSjlHWEY2UlN0d1I4bEYyWEJSRFc2bnVydEk1T1JZUXUyYkNldDlEb2dZVmRzZ1RQM19uNXI5TW5QWk9ZUQ?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
     },
     {
-      "id": "art_7091e67c54",
-      "title": "富國銀行：將Salesforce目標價下調至215美元 - TradingView",
-      "score": 81,
-      "source": "Monday CRM",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "U02 UX 研究與設計趨勢"
-      ],
-      "date": "2026-11-30T11:41:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xbS1Sd0wzMUhyNnVjVmoweHJCbFdmUXdHNldtNi1KQmZETW1uMkVCRkEtMWRESXVib1BEbDByOUFqc0s1SWxNMzNwNzZraGxSZDdwRm5aRjZzMnlCMy0xcWJ3emgxUjZnQlY0?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
-    },
-    {
-      "id": "art_76e3d603ac",
-      "title": "超多人愛用！訂位平台inline爆資安事件 信用卡資料也外洩 - 東森新聞",
+      "id": "art_101ac1662b",
+      "title": "訂位平臺inline公告遭外部攻擊，部分顧客訂位資料遭未經授權存取 - iThome",
       "score": 81,
       "source": "inline",
       "brands": [
@@ -201,8 +204,8 @@
       "types": [
         "U02 UX 研究與設計趨勢"
       ],
-      "date": "2026-12-01T09:03:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jLXRrNE5NRmVvZ0ZzVEdoaXRzaVlyMUgxQ1l0MW5feWlhR1g1RGRCY2RhNDQ2c3lPbUhpS3pKLVRBQnRXV1lEMnRUUUVOajFfZkxySQ?oc=5",
+      "date": "2026-12-02T05:15:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3RXVHUXJuN3VycklRckZ3ZUxaS1czZEFQUFI4dDlYaEFHMF9JV1diam0tWENnVXhOa1U5Vnl6LXJuVl8zNDdsc1VLdmZRZw?oc=5",
       "recommendation_reason": "追蹤品牌 inline 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
     }
   ]
