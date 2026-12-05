@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T01:50:12.636222",
+  "generated_at": "2026-12-05T08:52:21.235538",
   "window_days": 7,
-  "total": 242,
+  "total": 253,
   "priority_count": 96,
   "by_system": {
-    "CRM": 94,
-    "PMS": 23,
-    "FBM": 46,
-    "TECH": 82
+    "CRM": 99,
+    "FBM": 48,
+    "PMS": 25,
+    "TECH": 84
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 63
+      "count": 59
     },
     {
       "brand": "Salesforce",
@@ -24,69 +24,69 @@
     },
     {
       "brand": "inline",
-      "count": 16
+      "count": 17
     },
     {
       "brand": "RateGain",
-      "count": 6
-    },
-    {
-      "brand": "Guesty",
-      "count": 5
-    },
-    {
-      "brand": "Mews",
-      "count": 4
+      "count": 7
     },
     {
       "brand": "OpenTable",
-      "count": 3
-    },
-    {
-      "brand": "tripla",
-      "count": 2
+      "count": 4
     },
     {
       "brand": "Cloudbeds",
-      "count": 2
+      "count": 4
+    },
+    {
+      "brand": "Zoho CRM",
+      "count": 4
+    },
+    {
+      "brand": "tripla",
+      "count": 3
+    },
+    {
+      "brand": "Mews",
+      "count": 3
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 121
+      "count": 127
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 88
+      "count": 95
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 24
+      "count": 26
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 17
+      "count": 16
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 10
+      "count": 9
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 3
+      "count": 4
     }
   ],
   "top_combos": [
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 51
+      "count": 53
     },
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 49
+      "count": 52
     },
     {
       "system": "FBM",
@@ -96,12 +96,12 @@
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 35
+      "count": 40
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 18
+      "count": 21
     },
     {
       "system": "TECH",
@@ -111,7 +111,7 @@
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 15
+      "count": 14
     },
     {
       "system": "TECH",
@@ -120,18 +120,34 @@
     },
     {
       "system": "CRM",
-      "type": "T02 產品架構與資料模型",
+      "type": "P01 競品與產品更新",
       "count": 6
     },
     {
       "system": "CRM",
-      "type": "P01 競品與產品更新",
+      "type": "T02 產品架構與資料模型",
       "count": 5
     }
   ],
   "top_articles": [
     {
-      "id": "art_7f7eed2687",
+      "id": "art_18cff76a11",
+      "title": "Salesforce 推出 Missionforce Foundry，讓政府與受管制產業在自家安全邊界內訓練 AI 模型 - 資安人科技網",
+      "score": 95,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-04T03:40:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckk4RGhsN2RrUEtEaS1XT3lmdmpUejQ3SG51OElTcXRIT3F0OUpNTTdEdUd2dDVsNHJNTWN4UHBLUkl0OFhxcC0yZE1XQkVtSTFXc2dYQnp5UV9SRzAwTTJ3VlB1UDd1cmV0ckZIdGFRbWNwM0kzQlFRelZneEZLMU1B?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_9ca83e5e61",
       "title": "Yanolja Launches YCS API and Introduces MCP Module to Simplify Hotel Platform Connections - The Malaysian Reserve",
       "score": 91,
       "source": "RMS Cloud",
@@ -143,13 +159,13 @@
         "A01 AI 工具與工作流",
         "T01 前端與 API 基礎"
       ],
-      "date": "2026-12-01T23:37:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2VYVkVmZGFDdXB1M3M4WU1Qc0dBNWgzWElpODZqR2dKVlpucWF0bDFMSy1wRXdRemQ2cThjRS1scEpwVWNUZlJHdE1Qb3lveHJwbWFFVDdOT0NmZlo2SXp0T2RNUV9YNWpHc0VEemVoZFY1aTVHY0p4N1dEcWtwb0hJR2ZrYTdKUUtld29ueGd3OGRuYTBwSm1Zd3NHVFhBZWlnOHFYbEZqWi1YS2M3Mmw1NWdSbnNtV2Y3c0ViXzdudEpxcldERGNxVHpvQQ?oc=5",
+      "date": "2026-12-01T23:37:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXViZFowY1kwT0tFRWJVY3hpengyV2pWbTVxOFdGWW85RHlud0oxRWVRLVN1R2Y3N3BiVWEyUEpEVjNKMjVBdTN3cWR3OXM4Sy05LU1IT0JYZlRPcFNnT3BfU1Zpa0x5b3RadGpyMXZKRHJwZW5JdWhQbWg3LVpyR3VxaWsxcnZGYm5jdWN6TjcwRDdNeFJwVkxnYTM1dE5SZXpiX0EzcDYxRHlhNUdjTzA4MzRJN3VfZlhDaWdzMUxiSTRuRlhSYWRfU0J4VUQzV0VV?oc=5",
       "recommendation_reason": "追蹤品牌 Mews 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_0eae4fd478",
-      "title": "OpenAI 與 Salesforce 擴大結盟：Salesforce 工作流程進駐 ChatGPT，「dots」代理接手繁瑣雜務 - BigGo 財經",
+      "id": "art_87e3ee2cce",
+      "title": "繼 Claude、Copilot 之後，Salesforce 攜手 OpenAI 推 ChatGPTforce，用語音在ChatGPT 查商機、送報價 - INSIDE",
       "score": 85,
       "source": "Salesforce",
       "brands": [
@@ -158,55 +174,40 @@
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-02T22:25:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJeUhSc1gyc2lYcEVuemF6RGpYMFIyZWJYWnRiRnRhNGRyM3VLMnE1U3NzVEJKcDZ2ME81cjJwWGJQa2Y3WEMzV2FIRlAxRklpNDZ6VzRHNzNhVHZqV2dWa1lGS1N6ZHR5VlVBekloM2JSbmI1Zmh1Z2RR?oc=5",
+      "date": "2026-12-04T07:07:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenoxNVRqQm9ycUlOdTVjM2N6YVpoYU1lN3BBOTFDdm1tU3FfRkZEa2poeTFRZ3VlTTFGVkFfajVDcnZtblJjaGZwWXZEWW5ITmtmc1hXQjdGWmxtcDBpa25xbG43REdUY2dXMmxTVjNiMEtHeWtsYTBsRGtFZHNyZXlrRUtFUjFmNG01Z2d6dmpfdWxT?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_6f1585064d",
-      "title": "Salesforce與OpenAI擴大CRM及ChatGPT合作夥伴關係 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "score": 85,
-      "source": "Salesforce",
+      "id": "art_c233606d89",
+      "title": "Trending Tastes: OpenTable Unveils Dining Trends Set to Define 2027 - Quamnet",
+      "score": 84,
+      "source": "OpenTable",
       "brands": [
-        "HubSpot",
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-04T01:00:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOXVlM1RjUzVfZ29DLWlNWXhHWlRpdkZTVkhzQnpDYTh5aUhGSXE1S3FpcXRHU084RnAycFV2V1dTREtEOEpreHpnLUFwVlhMVm54cFFQRWxUMDQtYXhn?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_1f8b9a6ab6",
+      "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
+      "score": 84,
+      "source": "BRAND/Salesforce",
+      "brands": [
         "Salesforce"
       ],
       "types": [
+        "P01 競品與產品更新",
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-02T21:49:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWGNKNTBQbVluSHhqN1JOUHFyb0N0UjRVcmZNMEJFNTNPV1EyS1VySUsxMGNjYnBMaEk0dnRBamgzNXlXMHBlRVNjem1DcHJ5QmN0M2JsY1dEMzRHZ293cEhGWDYzOG1XRENveUdleE0?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_e47863a59a",
-      "title": "《美股法說》Salesforce財測上調，AI訂單與大單擴張 - 台視全球資訊網",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "U02 UX 研究與設計趨勢"
-      ],
-      "date": "2026-12-03T04:18:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM09sZXV6cHNkSG0xdUZXREZEMXFfUS1fVlY2T1RwTFhzUTl0ZXFCZVUtbkh6Z0JfY1FDSzBMS3pWNXhjdm9EcGEtSThQZ3BQU1NlZ0E0dUk0dUJSaXdBRFNoai1xdUZNZkNfb1ZnYkMtRFVfcTJKN1R0N3pqdjZfT0U2N3FKT1AzZ0lYMm9laGtSc0ZfblNLZmU1UDFfb292VGphb3lDdW5jZzQ?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
-    },
-    {
-      "id": "art_9d4d334f12",
-      "title": "Salesforce（紀要）：Q3 雙超，Q4 cRPO 降速成焦點｜長橋證券 - Longbridge",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "U02 UX 研究與設計趨勢"
-      ],
-      "date": "2026-12-02T23:40:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QU3cwX2VsMUxRYlRTWWxMcWJ1czVPNXhlckx4MlE4Yl9fYS03SHRDcjdiaXNPTDBOWG5LWXVSbW03bnM3cTA2bnlSSlpKMkhRYnlid0hBYnBDV0lSNmFv?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
+      "date": "2026-12-04T18:14:51+00:00",
+      "url": "https://www.salesforce.com/blog/a2a-persuasion/",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
     }
   ]
 }
