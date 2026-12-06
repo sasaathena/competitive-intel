@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-05T08:52:21.235538",
+  "generated_at": "2026-12-06T08:37:07.154582",
   "window_days": 7,
-  "total": 253,
-  "priority_count": 96,
+  "total": 255,
+  "priority_count": 82,
   "by_system": {
-    "CRM": 99,
-    "FBM": 48,
-    "PMS": 25,
+    "CRM": 102,
+    "FBM": 46,
+    "PMS": 26,
     "TECH": 84
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 59
+      "count": 66
     },
     {
       "brand": "Salesforce",
-      "count": 40
+      "count": 37
     },
     {
       "brand": "Resy",
-      "count": 25
+      "count": 22
     },
     {
       "brand": "inline",
@@ -31,38 +31,38 @@
       "count": 7
     },
     {
+      "brand": "Zoho CRM",
+      "count": 6
+    },
+    {
       "brand": "OpenTable",
-      "count": 4
+      "count": 5
     },
     {
       "brand": "Cloudbeds",
       "count": 4
     },
     {
-      "brand": "Zoho CRM",
+      "brand": "tripla",
       "count": 4
     },
     {
-      "brand": "tripla",
-      "count": 3
-    },
-    {
-      "brand": "Mews",
-      "count": 3
+      "brand": "Guesty",
+      "count": 4
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 127
+      "count": 128
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 95
+      "count": 97
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 26
+      "count": 25
     },
     {
       "type": "T01 前端與 API 基礎",
@@ -70,7 +70,7 @@
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 9
+      "count": 8
     },
     {
       "type": "U01 UI/UX 設計案例",
@@ -79,24 +79,24 @@
   ],
   "top_combos": [
     {
+      "system": "CRM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 55
+    },
+    {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
       "count": 53
     },
     {
-      "system": "CRM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 52
-    },
-    {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 45
+      "count": 43
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 40
+      "count": 41
     },
     {
       "system": "PMS",
@@ -106,12 +106,12 @@
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 16
+      "count": 17
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 14
+      "count": 15
     },
     {
       "system": "TECH",
@@ -121,78 +121,15 @@
     {
       "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 6
+      "count": 5
     },
     {
       "system": "CRM",
       "type": "T02 產品架構與資料模型",
-      "count": 5
+      "count": 4
     }
   ],
   "top_articles": [
-    {
-      "id": "art_18cff76a11",
-      "title": "Salesforce 推出 Missionforce Foundry，讓政府與受管制產業在自家安全邊界內訓練 AI 模型 - 資安人科技網",
-      "score": 95,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-04T03:40:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckk4RGhsN2RrUEtEaS1XT3lmdmpUejQ3SG51OElTcXRIT3F0OUpNTTdEdUd2dDVsNHJNTWN4UHBLUkl0OFhxcC0yZE1XQkVtSTFXc2dYQnp5UV9SRzAwTTJ3VlB1UDd1cmV0ckZIdGFRbWNwM0kzQlFRelZneEZLMU1B?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_9ca83e5e61",
-      "title": "Yanolja Launches YCS API and Introduces MCP Module to Simplify Hotel Platform Connections - The Malaysian Reserve",
-      "score": 91,
-      "source": "RMS Cloud",
-      "brands": [
-        "Mews"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流",
-        "T01 前端與 API 基礎"
-      ],
-      "date": "2026-12-01T23:37:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXViZFowY1kwT0tFRWJVY3hpengyV2pWbTVxOFdGWW85RHlud0oxRWVRLVN1R2Y3N3BiVWEyUEpEVjNKMjVBdTN3cWR3OXM4Sy05LU1IT0JYZlRPcFNnT3BfU1Zpa0x5b3RadGpyMXZKRHJwZW5JdWhQbWg3LVpyR3VxaWsxcnZGYm5jdWN6TjcwRDdNeFJwVkxnYTM1dE5SZXpiX0EzcDYxRHlhNUdjTzA4MzRJN3VfZlhDaWdzMUxiSTRuRlhSYWRfU0J4VUQzV0VV?oc=5",
-      "recommendation_reason": "追蹤品牌 Mews 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_87e3ee2cce",
-      "title": "繼 Claude、Copilot 之後，Salesforce 攜手 OpenAI 推 ChatGPTforce，用語音在ChatGPT 查商機、送報價 - INSIDE",
-      "score": 85,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-04T07:07:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenoxNVRqQm9ycUlOdTVjM2N6YVpoYU1lN3BBOTFDdm1tU3FfRkZEa2poeTFRZ3VlTTFGVkFfajVDcnZtblJjaGZwWXZEWW5ITmtmc1hXQjdGWmxtcDBpa25xbG43REdUY2dXMmxTVjNiMEtHeWtsYTBsRGtFZHNyZXlrRUtFUjFmNG01Z2d6dmpfdWxT?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_c233606d89",
-      "title": "Trending Tastes: OpenTable Unveils Dining Trends Set to Define 2027 - Quamnet",
-      "score": 84,
-      "source": "OpenTable",
-      "brands": [
-        "OpenTable"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-04T01:00:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOXVlM1RjUzVfZ29DLWlNWXhHWlRpdkZTVkhzQnpDYTh5aUhGSXE1S3FpcXRHU084RnAycFV2V1dTREtEOEpreHpnLUFwVlhMVm54cFFQRWxUMDQtYXhn?oc=5",
-      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
     {
       "id": "art_1f8b9a6ab6",
       "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
@@ -208,6 +145,67 @@
       "date": "2026-12-04T18:14:51+00:00",
       "url": "https://www.salesforce.com/blog/a2a-persuasion/",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_0eae4fd478",
+      "title": "OpenAI 與 Salesforce 擴大結盟：Salesforce 工作流程進駐 ChatGPT，「dots」代理接手繁瑣雜務 - BigGo 財經",
+      "score": 83,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-02T22:25:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJeUhSc1gyc2lYcEVuemF6RGpYMFIyZWJYWnRiRnRhNGRyM3VLMnE1U3NzVEJKcDZ2ME81cjJwWGJQa2Y3WEMzV2FIRlAxRklpNDZ6VzRHNzNhVHZqV2dWa1lGS1N6ZHR5VlVBekloM2JSbmI1Zmh1Z2RR?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_6f1585064d",
+      "title": "Salesforce與OpenAI擴大CRM及ChatGPT合作夥伴關係 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "score": 83,
+      "source": "Salesforce",
+      "brands": [
+        "HubSpot",
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-02T21:49:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWGNKNTBQbVluSHhqN1JOUHFyb0N0UjRVcmZNMEJFNTNPV1EyS1VySUsxMGNjYnBMaEk0dnRBamgzNXlXMHBlRVNjem1DcHJ5QmN0M2JsY1dEMzRHZ293cEhGWDYzOG1XRENveUdleE0?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_c233606d89",
+      "title": "Trending Tastes: OpenTable Unveils Dining Trends Set to Define 2027 - Quamnet",
+      "score": 82,
+      "source": "OpenTable",
+      "brands": [
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-04T01:00:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOXVlM1RjUzVfZ29DLWlNWXhHWlRpdkZTVkhzQnpDYTh5aUhGSXE1S3FpcXRHU084RnAycFV2V1dTREtEOEpreHpnLUFwVlhMVm54cFFQRWxUMDQtYXhn?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_51f34efedf",
+      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
+      "score": 81,
+      "source": "科技新報",
+      "brands": [
+        "Cloudbeds"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-06T06:00:25+00:00",
+      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
+      "recommendation_reason": "追蹤品牌 Cloudbeds 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     }
   ]
 }
