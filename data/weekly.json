@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T08:37:07.154582",
+  "generated_at": "2026-12-07T09:31:45.223573",
   "window_days": 7,
-  "total": 255,
-  "priority_count": 82,
+  "total": 248,
+  "priority_count": 69,
   "by_system": {
-    "CRM": 102,
-    "FBM": 46,
+    "CRM": 96,
+    "FBM": 48,
     "PMS": 26,
-    "TECH": 84
+    "TECH": 79
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 66
+      "count": 60
     },
     {
       "brand": "Salesforce",
-      "count": 37
+      "count": 36
     },
     {
       "brand": "Resy",
-      "count": 22
+      "count": 24
     },
     {
       "brand": "inline",
@@ -39,11 +39,11 @@
       "count": 5
     },
     {
-      "brand": "Cloudbeds",
+      "brand": "tripla",
       "count": 4
     },
     {
-      "brand": "tripla",
+      "brand": "SiteMinder",
       "count": 4
     },
     {
@@ -54,15 +54,15 @@
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 128
+      "count": 139
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 97
+      "count": 81
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 25
+      "count": 19
     },
     {
       "type": "T01 前端與 API 基礎",
@@ -70,43 +70,38 @@
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 8
+      "count": 6
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 4
+      "count": 5
     }
   ],
   "top_combos": [
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 55
+      "count": 62
     },
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 53
+      "count": 48
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 43
+      "count": 45
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 41
+      "count": 31
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 21
-    },
-    {
-      "system": "TECH",
-      "type": "P01 競品與產品更新",
-      "count": 17
+      "count": 22
     },
     {
       "system": "TECH",
@@ -115,41 +110,30 @@
     },
     {
       "system": "TECH",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 10
+      "type": "P01 競品與產品更新",
+      "count": 13
     },
     {
-      "system": "CRM",
-      "type": "P01 競品與產品更新",
+      "system": "TECH",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 11
+    },
+    {
+      "system": "TECH",
+      "type": "U01 UI/UX 設計案例",
       "count": 5
     },
     {
-      "system": "CRM",
-      "type": "T02 產品架構與資料模型",
-      "count": 4
+      "system": "FBM",
+      "type": "P01 競品與產品更新",
+      "count": 3
     }
   ],
   "top_articles": [
     {
-      "id": "art_1f8b9a6ab6",
-      "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
-      "score": 84,
-      "source": "BRAND/Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-04T18:14:51+00:00",
-      "url": "https://www.salesforce.com/blog/a2a-persuasion/",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_0eae4fd478",
-      "title": "OpenAI 與 Salesforce 擴大結盟：Salesforce 工作流程進駐 ChatGPT，「dots」代理接手繁瑣雜務 - BigGo 財經",
-      "score": 83,
+      "id": "art_a878d0e1cb",
+      "title": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - TradingView",
+      "score": 85,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -157,25 +141,24 @@
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-02T22:25:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJeUhSc1gyc2lYcEVuemF6RGpYMFIyZWJYWnRiRnRhNGRyM3VLMnE1U3NzVEJKcDZ2ME81cjJwWGJQa2Y3WEMzV2FIRlAxRklpNDZ6VzRHNzNhVHZqV2dWa1lGS1N6ZHR5VlVBekloM2JSbmI1Zmh1Z2RR?oc=5",
+      "date": "2026-12-05T13:30:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbVMydThIZWRvc1gxUlVydkl0RE82RmpuWUFWbVlhR0RTWkU2Wnd6dGNzSFE3UHZ6bVN2N2J6cmNzSDdvUFVRWjlOX19JZFQ3d0hhN1pxMWRmdV82SVJtVU9ZdkdVQ0h3Tl92M21HdnczYkZPekxRMjE0dU9mY0MyM3V5bTdjM3Z5Y0wwYWNfa0RBLVZ6NVdnYkZLYXI1b3BjUE84dm42bzdrUGRiNE1Ka3pzNVY1eWxnanJMOXQwRW56RFlBVkw0TWdHNzlLYlNFWnBwdFpGQ3dtMlE4ZFpuY05rOHd4UQ?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_6f1585064d",
-      "title": "Salesforce與OpenAI擴大CRM及ChatGPT合作夥伴關係 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "id": "art_87e3ee2cce",
+      "title": "繼 Claude、Copilot 之後，Salesforce 攜手 OpenAI 推 ChatGPTforce，用語音在ChatGPT 查商機、送報價 - INSIDE",
       "score": 83,
       "source": "Salesforce",
       "brands": [
-        "HubSpot",
         "Salesforce"
       ],
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-02T21:49:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWGNKNTBQbVluSHhqN1JOUHFyb0N0UjRVcmZNMEJFNTNPV1EyS1VySUsxMGNjYnBMaEk0dnRBamgzNXlXMHBlRVNjem1DcHJ5QmN0M2JsY1dEMzRHZ293cEhGWDYzOG1XRENveUdleE0?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "date": "2026-12-04T07:07:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenoxNVRqQm9ycUlOdTVjM2N6YVpoYU1lN3BBOTFDdm1tU3FfRkZEa2poeTFRZ3VlTTFGVkFfajVDcnZtblJjaGZwWXZEWW5ITmtmc1hXQjdGWmxtcDBpa25xbG43REdUY2dXMmxTVjNiMEtHeWtsYTBsRGtFZHNyZXlrRUtFUjFmNG01Z2d6dmpfdWxT?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
       "id": "art_c233606d89",
@@ -193,19 +176,35 @@
       "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_51f34efedf",
-      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
-      "score": 81,
-      "source": "科技新報",
+      "id": "art_1f8b9a6ab6",
+      "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
+      "score": 82,
+      "source": "BRAND/Salesforce",
       "brands": [
-        "Cloudbeds"
+        "Salesforce"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-04T18:14:51+00:00",
+      "url": "https://www.salesforce.com/blog/a2a-persuasion/",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_0eae4fd478",
+      "title": "OpenAI 與 Salesforce 擴大結盟：Salesforce 工作流程進駐 ChatGPT，「dots」代理接手繁瑣雜務 - BigGo 財經",
+      "score": 81,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
       ],
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-06T06:00:25+00:00",
-      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
-      "recommendation_reason": "追蹤品牌 Cloudbeds 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "date": "2026-12-02T22:25:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJeUhSc1gyc2lYcEVuemF6RGpYMFIyZWJYWnRiRnRhNGRyM3VLMnE1U3NzVEJKcDZ2ME81cjJwWGJQa2Y3WEMzV2FIRlAxRklpNDZ6VzRHNzNhVHZqV2dWa1lGS1N6ZHR5VlVBekloM2JSbmI1Zmh1Z2RR?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
     }
   ]
 }
