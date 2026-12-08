@@ -1,79 +1,79 @@
 {
-  "generated_at": "2026-12-07T09:31:45.223573",
+  "generated_at": "2026-12-08T11:44:01.207861",
   "window_days": 7,
-  "total": 248,
-  "priority_count": 69,
+  "total": 232,
+  "priority_count": 63,
   "by_system": {
-    "CRM": 96,
-    "FBM": 48,
+    "CRM": 94,
+    "FBM": 40,
     "PMS": 26,
-    "TECH": 79
+    "TECH": 72
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 60
+      "count": 59
     },
     {
       "brand": "Salesforce",
-      "count": 36
+      "count": 38
     },
     {
       "brand": "Resy",
-      "count": 24
+      "count": 18
     },
     {
       "brand": "inline",
-      "count": 17
+      "count": 15
     },
     {
       "brand": "RateGain",
-      "count": 7
+      "count": 8
     },
     {
       "brand": "Zoho CRM",
-      "count": 6
+      "count": 8
+    },
+    {
+      "brand": "Cloudbeds",
+      "count": 7
     },
     {
       "brand": "OpenTable",
-      "count": 5
-    },
-    {
-      "brand": "tripla",
-      "count": 4
-    },
-    {
-      "brand": "SiteMinder",
-      "count": 4
+      "count": 6
     },
     {
       "brand": "Guesty",
       "count": 4
+    },
+    {
+      "brand": "tripla",
+      "count": 3
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 139
+      "count": 124
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 81
+      "count": 79
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 19
+      "count": 22
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 16
-    },
-    {
-      "type": "T02 產品架構與資料模型",
-      "count": 6
+      "count": 17
     },
     {
       "type": "U01 UI/UX 設計案例",
+      "count": 6
+    },
+    {
+      "type": "T02 產品架構與資料模型",
       "count": 5
     }
   ],
@@ -81,27 +81,27 @@
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 62
+      "count": 56
     },
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 48
+      "count": 43
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 45
+      "count": 37
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 31
+      "count": 33
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 22
+      "count": 21
     },
     {
       "system": "TECH",
@@ -116,24 +116,24 @@
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 11
+      "count": 10
+    },
+    {
+      "system": "CRM",
+      "type": "P01 競品與產品更新",
+      "count": 6
     },
     {
       "system": "TECH",
       "type": "U01 UI/UX 設計案例",
       "count": 5
-    },
-    {
-      "system": "FBM",
-      "type": "P01 競品與產品更新",
-      "count": 3
     }
   ],
   "top_articles": [
     {
       "id": "art_a878d0e1cb",
       "title": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - TradingView",
-      "score": 85,
+      "score": 83,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -146,34 +146,20 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_87e3ee2cce",
-      "title": "繼 Claude、Copilot 之後，Salesforce 攜手 OpenAI 推 ChatGPTforce，用語音在ChatGPT 查商機、送報價 - INSIDE",
+      "id": "art_34d0d6ab9b",
+      "title": "How Salesforce Is Building an AI-First Back Office: Start Small, Measure, Scale",
       "score": 83,
-      "source": "Salesforce",
+      "source": "BRAND/Salesforce",
       "brands": [
         "Salesforce"
       ],
       "types": [
-        "A01 AI 工具與工作流"
+        "P01 競品與產品更新",
+        "U01 UI/UX 設計案例"
       ],
-      "date": "2026-12-04T07:07:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenoxNVRqQm9ycUlOdTVjM2N6YVpoYU1lN3BBOTFDdm1tU3FfRkZEa2poeTFRZ3VlTTFGVkFfajVDcnZtblJjaGZwWXZEWW5ITmtmc1hXQjdGWmxtcDBpa25xbG43REdUY2dXMmxTVjNiMEtHeWtsYTBsRGtFZHNyZXlrRUtFUjFmNG01Z2d6dmpfdWxT?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_c233606d89",
-      "title": "Trending Tastes: OpenTable Unveils Dining Trends Set to Define 2027 - Quamnet",
-      "score": 82,
-      "source": "OpenTable",
-      "brands": [
-        "OpenTable"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-04T01:00:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOXVlM1RjUzVfZ29DLWlNWXhHWlRpdkZTVkhzQnpDYTh5aUhGSXE1S3FpcXRHU084RnAycFV2V1dTREtEOEpreHpnLUFwVlhMVm54cFFQRWxUMDQtYXhn?oc=5",
-      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
+      "date": "2026-12-07T18:15:04+00:00",
+      "url": "https://www.salesforce.com/blog/ai-first-back-office/",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
       "id": "art_1f8b9a6ab6",
@@ -205,6 +191,22 @@
       "date": "2026-12-02T22:25:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJeUhSc1gyc2lYcEVuemF6RGpYMFIyZWJYWnRiRnRhNGRyM3VLMnE1U3NzVEJKcDZ2ME81cjJwWGJQa2Y3WEMzV2FIRlAxRklpNDZ6VzRHNzNhVHZqV2dWa1lGS1N6ZHR5VlVBekloM2JSbmI1Zmh1Z2RR?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
+    },
+    {
+      "id": "art_6f1585064d",
+      "title": "Salesforce與OpenAI擴大CRM及ChatGPT合作夥伴關係 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "score": 81,
+      "source": "Salesforce",
+      "brands": [
+        "HubSpot",
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-02T21:49:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWGNKNTBQbVluSHhqN1JOUHFyb0N0UjRVcmZNMEJFNTNPV1EyS1VySUsxMGNjYnBMaEk0dnRBamgzNXlXMHBlRVNjem1DcHJ5QmN0M2JsY1dEMzRHZ293cEhGWDYzOG1XRENveUdleE0?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
     }
   ]
 }
