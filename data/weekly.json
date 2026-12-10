@@ -1,112 +1,112 @@
 {
-  "generated_at": "2026-12-09T12:25:00.646036",
+  "generated_at": "2026-12-10T15:06:39.802599",
   "window_days": 7,
-  "total": 211,
-  "priority_count": 56,
+  "total": 227,
+  "priority_count": 60,
   "by_system": {
-    "CRM": 91,
+    "CRM": 96,
     "FBM": 22,
-    "TECH": 76,
-    "PMS": 22
+    "TECH": 84,
+    "PMS": 26
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 54
+      "count": 61
     },
     {
       "brand": "Salesforce",
-      "count": 36
+      "count": 33
     },
     {
       "brand": "Resy",
-      "count": 11
+      "count": 14
     },
     {
       "brand": "Zoho CRM",
-      "count": 9
-    },
-    {
-      "brand": "inline",
-      "count": 6
+      "count": 11
     },
     {
       "brand": "Cloudbeds",
-      "count": 6
+      "count": 8
     },
     {
       "brand": "RateGain",
-      "count": 5
-    },
-    {
-      "brand": "SiteMinder",
-      "count": 4
+      "count": 7
     },
     {
       "brand": "Guesty",
-      "count": 4
+      "count": 5
     },
     {
       "brand": "OpenTable",
       "count": 4
+    },
+    {
+      "brand": "inline",
+      "count": 3
+    },
+    {
+      "brand": "SiteMinder",
+      "count": 3
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 97
+      "count": 96
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 87
+      "count": 91
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 26
+      "count": 35
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 15
+      "count": 16
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 9
+      "count": 6
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 6
+      "count": 4
     }
   ],
   "top_combos": [
     {
-      "system": "CRM",
-      "type": "U02 UX 研究與設計趨勢",
+      "system": "TECH",
+      "type": "A01 AI 工具與工作流",
       "count": 50
     },
     {
-      "system": "TECH",
-      "type": "A01 AI 工具與工作流",
-      "count": 49
+      "system": "CRM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 48
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 34
-    },
-    {
-      "system": "FBM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 21
+      "count": 37
     },
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 18
+      "count": 22
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 16
+      "count": 21
+    },
+    {
+      "system": "FBM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 19
     },
     {
       "system": "TECH",
@@ -114,26 +114,42 @@
       "count": 14
     },
     {
+      "system": "CRM",
+      "type": "P01 競品與產品更新",
+      "count": 11
+    },
+    {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 10
+      "count": 8
     },
     {
       "system": "CRM",
-      "type": "P01 競品與產品更新",
-      "count": 7
-    },
-    {
-      "system": "TECH",
-      "type": "U01 UI/UX 設計案例",
-      "count": 5
+      "type": "T02 產品架構與資料模型",
+      "count": 3
     }
   ],
   "top_articles": [
     {
+      "id": "art_6eef0adb0b",
+      "title": "AI for sales call prep: A step-by-step workflow",
+      "score": 84,
+      "source": "BRAND/HubSpot·Sales",
+      "brands": [
+        "HubSpot"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-09T17:10:02+00:00",
+      "url": "https://blog.hubspot.com/sales/ai-sales-call-prep",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
       "id": "art_298ae1fd26",
       "title": "Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion - TradingView",
-      "score": 85,
+      "score": 83,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -146,8 +162,8 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_a878d0e1cb",
-      "title": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - TradingView",
+      "id": "art_b8928d803d",
+      "title": "Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further? - TradingView",
       "score": 83,
       "source": "Salesforce",
       "brands": [
@@ -156,55 +172,40 @@
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-05T13:30:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbVMydThIZWRvc1gxUlVydkl0RE82RmpuWUFWbVlhR0RTWkU2Wnd6dGNzSFE3UHZ6bVN2N2J6cmNzSDdvUFVRWjlOX19JZFQ3d0hhN1pxMWRmdV82SVJtVU9ZdkdVQ0h3Tl92M21HdnczYkZPekxRMjE0dU9mY0MyM3V5bTdjM3Z5Y0wwYWNfa0RBLVZ6NVdnYkZLYXI1b3BjUE84dm42bzdrUGRiNE1Ka3pzNVY1eWxnanJMOXQwRW56RFlBVkw0TWdHNzlLYlNFWnBwdFpGQ3dtMlE4ZFpuY05rOHd4UQ?oc=5",
+      "date": "2026-12-08T13:57:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnhQXy1Qd01kUURJYlRhMUdkVUtHaXpMR2NsLVZxZ1FraU94TTBCbzR6ZkpRVHVzWlMzWUVZRlMxVk5wWjVOVE03T0otb0lVdTdZQ1psU1E1OGZ5NllxWjVWTkVnZ2laQ20tTFhUTDhwVklzM3ZfeVlqSlprTFpKcVQ5LVV5djJHWUgzMGtvMlN6MUE3aVM3VW1neTYzLXoxWXNoM3hVVmRYaVpmc2hmdHoyM29tM1VLM3BPdlM3aw?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_34d0d6ab9b",
-      "title": "How Salesforce Is Building an AI-First Back Office: Start Small, Measure, Scale",
-      "score": 83,
-      "source": "BRAND/Salesforce",
+      "id": "art_d0dcf0f8f3",
+      "title": "SmallBusinessLoans推出由Salesforce驅動的AI智能助手Alto，旨在革新小型企業市場體驗 - 富途牛牛",
+      "score": 82,
+      "source": "Salesforce",
       "brands": [
         "Salesforce"
       ],
       "types": [
-        "P01 競品與產品更新",
-        "U01 UI/UX 設計案例"
+        "P01 競品與產品更新"
       ],
-      "date": "2026-12-07T18:15:04+00:00",
-      "url": "https://www.salesforce.com/blog/ai-first-back-office/",
+      "date": "2026-12-08T14:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ09lRl9IRThuREVHOGh5Q3hUN2h6cDFBTFdDQklIcFZ6RVJXd3hQQkFEZW9GTVlzWU1QUTZoeDZkb2VOYWltQWlHMnhwb3BNeE9HMjRaclFMUWthSWhUc3RvODhZbENCejgyVUpDYXpSRjRHd3VNMlJVNDEtem9KSEtGR25wM3dYYlNtaEdHOFlVRkZpTHlPYTlLcmlwdGVsSW1fUWR2eFNnb05iQ1hMbUl3?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_0eae4fd478",
-      "title": "OpenAI 與 Salesforce 擴大結盟：Salesforce 工作流程進駐 ChatGPT，「dots」代理接手繁瑣雜務 - BigGo 財經",
+      "id": "art_e1c3059988",
+      "title": "Salesforce Inc(CRM)股票12月9日盤中下跌3.48%：投資者必看的核心資訊 - TradingKey",
       "score": 81,
       "source": "Salesforce",
       "brands": [
+        "HubSpot",
         "Salesforce"
       ],
       "types": [
-        "A01 AI 工具與工作流"
+        "U02 UX 研究與設計趨勢"
       ],
-      "date": "2026-12-02T22:25:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJeUhSc1gyc2lYcEVuemF6RGpYMFIyZWJYWnRiRnRhNGRyM3VLMnE1U3NzVEJKcDZ2ME81cjJwWGJQa2Y3WEMzV2FIRlAxRklpNDZ6VzRHNzNhVHZqV2dWa1lGS1N6ZHR5VlVBekloM2JSbmI1Zmh1Z2RR?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
-    },
-    {
-      "id": "art_6ddda10de3",
-      "title": "Salesforce Jumps Into AI Infrastructure on the Road to $50 Billion - Cloud Wars",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-07T12:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbU9kY1dzWEN1TWoyRHlGS0I1TzIxSnVFR1JNY0lSQXRYRlJoQVVCQlFVbnNNeW5IUWhzdllNbl82ck92SkdvUU84WVUtd21VTjB4SmpXblhSQjRBUVBwa193UE9tLWlJdHJCSS1xMjV1LW5tbmxteElqUTZvdlRGSDlzcWtMTzlha1F1V0cyM2htRjY2T0FPSHNyVEc0TVZoME5nY242Z0tjUQ?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "date": "2026-12-09T17:18:19+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0thbzNWWHNIN3R6NkxXZm1BcGdUZ3JPT0NtdnhCWnZac2gyZVptc2JPUmF3ZUpCTEFjUlBFa0xzU0M0VjhKZkRsYnFUaVhDNzN3OTlpQlg4M09DbnFHYjVTMWVYT2swbDJsNTN6T3pKWGNOV2ZaLWE4RENmUWNMUF9OM3B2RTlUSnZUTTBSZDFOb2RJ?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
     }
   ]
 }
