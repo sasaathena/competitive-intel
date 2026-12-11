@@ -1,33 +1,29 @@
 {
-  "generated_at": "2026-12-10T15:06:39.802599",
+  "generated_at": "2026-12-11T16:07:47.018091",
   "window_days": 7,
-  "total": 227,
-  "priority_count": 60,
+  "total": 223,
+  "priority_count": 61,
   "by_system": {
-    "CRM": 96,
-    "FBM": 22,
-    "TECH": 84,
-    "PMS": 26
+    "CRM": 90,
+    "FBM": 27,
+    "TECH": 86,
+    "PMS": 21
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 61
+      "count": 58
     },
     {
       "brand": "Salesforce",
-      "count": 33
+      "count": 27
     },
     {
       "brand": "Resy",
-      "count": 14
+      "count": 20
     },
     {
       "brand": "Zoho CRM",
-      "count": 11
-    },
-    {
-      "brand": "Cloudbeds",
       "count": 8
     },
     {
@@ -36,44 +32,48 @@
     },
     {
       "brand": "Guesty",
-      "count": 5
+      "count": 7
     },
     {
       "brand": "OpenTable",
-      "count": 4
+      "count": 5
+    },
+    {
+      "brand": "Stripe",
+      "count": 3
     },
     {
       "brand": "inline",
-      "count": 3
+      "count": 2
     },
     {
-      "brand": "SiteMinder",
-      "count": 3
+      "brand": "Cloudbeds",
+      "count": 2
     }
   ],
   "top_types": [
     {
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 96
+      "type": "A01 AI 工具與工作流",
+      "count": 101
     },
     {
-      "type": "A01 AI 工具與工作流",
-      "count": 91
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 87
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 35
+      "count": 39
     },
     {
       "type": "T01 前端與 API 基礎",
       "count": 16
     },
     {
-      "type": "T02 產品架構與資料模型",
+      "type": "U01 UI/UX 設計案例",
       "count": 6
     },
     {
-      "type": "U01 UI/UX 設計案例",
+      "type": "T02 產品架構與資料模型",
       "count": 4
     }
   ],
@@ -81,37 +81,42 @@
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 50
-    },
-    {
-      "system": "CRM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 48
+      "count": 54
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 37
+      "count": 42
+    },
+    {
+      "system": "CRM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 38
     },
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 22
-    },
-    {
-      "system": "PMS",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 21
+      "count": 24
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 19
+      "count": 21
+    },
+    {
+      "system": "PMS",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 17
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
       "count": 14
+    },
+    {
+      "system": "TECH",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 11
     },
     {
       "system": "CRM",
@@ -120,16 +125,28 @@
     },
     {
       "system": "TECH",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 8
-    },
-    {
-      "system": "CRM",
-      "type": "T02 產品架構與資料模型",
-      "count": 3
+      "type": "U01 UI/UX 設計案例",
+      "count": 6
     }
   ],
   "top_articles": [
+    {
+      "id": "art_c597ae1990",
+      "title": "Salesforce in Gemini Beta Brings Live CRM Workflows to Sellers - Unite.AI",
+      "score": 89,
+      "source": "Monday CRM",
+      "brands": [
+        "HubSpot",
+        "Salesforce"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-09T15:19:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaG5ITW13enhkYmlnb2hSWWYtdFRPT1N5QXhUSmx1QWF1aDZVbkItSUtibHExTkdDaUhLVmF6RS1ZSkxsQ29qaU5LbGxDSkRPaWc0Y0JWM2h5SDFLZzlNa3RQamdLbWVrX0tqQVE2VlpSalVLdjlzUDI3V3VKWE1vSUtmUk5FNkR6Y3Y3RQ?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
     {
       "id": "art_6eef0adb0b",
       "title": "AI for sales call prep: A step-by-step workflow",
@@ -150,7 +167,7 @@
       "id": "art_298ae1fd26",
       "title": "Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion - TradingView",
       "score": 83,
-      "source": "Salesforce",
+      "source": "Monday CRM",
       "brands": [
         "Salesforce"
       ],
@@ -165,7 +182,7 @@
       "id": "art_b8928d803d",
       "title": "Salesforce's Margins Expand in Q3: Can AI Lift Profitability Further? - TradingView",
       "score": 83,
-      "source": "Salesforce",
+      "source": "Monday CRM",
       "brands": [
         "Salesforce"
       ],
@@ -177,35 +194,19 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_d0dcf0f8f3",
-      "title": "SmallBusinessLoans推出由Salesforce驅動的AI智能助手Alto，旨在革新小型企業市場體驗 - 富途牛牛",
-      "score": 82,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-08T14:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ09lRl9IRThuREVHOGh5Q3hUN2h6cDFBTFdDQklIcFZ6RVJXd3hQQkFEZW9GTVlzWU1QUTZoeDZkb2VOYWltQWlHMnhwb3BNeE9HMjRaclFMUWthSWhUc3RvODhZbENCejgyVUpDYXpSRjRHd3VNMlJVNDEtem9KSEtGR25wM3dYYlNtaEdHOFlVRkZpTHlPYTlLcmlwdGVsSW1fUWR2eFNnb05iQ1hMbUl3?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_e1c3059988",
-      "title": "Salesforce Inc(CRM)股票12月9日盤中下跌3.48%：投資者必看的核心資訊 - TradingKey",
+      "id": "art_fda80ab36f",
+      "title": "10 Best Marketing Automation Software in 2027 - 재경일보",
       "score": 81,
-      "source": "Salesforce",
+      "source": "HubSpot",
       "brands": [
-        "HubSpot",
-        "Salesforce"
+        "HubSpot"
       ],
       "types": [
-        "U02 UX 研究與設計趨勢"
+        "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-09T17:18:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0thbzNWWHNIN3R6NkxXZm1BcGdUZ3JPT0NtdnhCWnZac2gyZVptc2JPUmF3ZUpCTEFjUlBFa0xzU0M0VjhKZkRsYnFUaVhDNzN3OTlpQlg4M09DbnFHYjVTMWVYT2swbDJsNTN6T3pKWGNOV2ZaLWE4RENmUWNMUF9OM3B2RTlUSnZUTTBSZDFOb2RJ?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
+      "date": "2026-12-10T19:41:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iUHRUaE5mNkFaWm5MaG5CdHRiYzFxcDdIM3ZiMGMydEh4WjFYOXJ0dGgxVEJ4aEZJcjM5VGhJSXp6cWt0WTlFTDNJQUh5ZHRDNWM3WjJaWTF1Nl9vLVFEYTVR?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     }
   ]
 }
