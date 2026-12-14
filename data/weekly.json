@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-13T14:12:01.846501",
+  "generated_at": "2026-12-14T15:20:02.829501",
   "window_days": 7,
-  "total": 229,
-  "priority_count": 53,
+  "total": 208,
+  "priority_count": 52,
   "by_system": {
-    "CRM": 97,
-    "FBM": 26,
-    "TECH": 88,
-    "PMS": 19
+    "CRM": 100,
+    "TECH": 73,
+    "PMS": 18,
+    "FBM": 18
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 62
+      "count": 63
     },
     {
       "brand": "Salesforce",
-      "count": 30
-    },
-    {
-      "brand": "Resy",
-      "count": 19
+      "count": 35
     },
     {
       "brand": "Zoho CRM",
       "count": 10
+    },
+    {
+      "brand": "Resy",
+      "count": 9
     },
     {
       "brand": "RateGain",
@@ -32,120 +32,104 @@
     },
     {
       "brand": "Guesty",
-      "count": 6
+      "count": 5
     },
     {
       "brand": "OpenTable",
       "count": 5
     },
     {
-      "brand": "Cloudbeds",
+      "brand": "inline",
+      "count": 3
+    },
+    {
+      "brand": "Mews",
       "count": 3
     },
     {
       "brand": "Stripe",
       "count": 3
-    },
-    {
-      "brand": "inline",
-      "count": 2
     }
   ],
   "top_types": [
     {
       "type": "A01 AI 工具與工作流",
-      "count": 102
+      "count": 107
     },
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 93
+      "count": 84
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 33
-    },
-    {
-      "type": "T01 前端與 API 基礎",
-      "count": 16
+      "count": 22
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 6
+      "count": 7
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 4
+      "count": 3
+    },
+    {
+      "type": "T01 前端與 API 基礎",
+      "count": 1
     }
   ],
   "top_combos": [
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 54
+      "count": 57
     },
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 47
+      "count": 46
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 42
-    },
-    {
-      "system": "TECH",
-      "type": "P01 競品與產品更新",
-      "count": 23
+      "count": 45
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 21
-    },
-    {
-      "system": "TECH",
-      "type": "T01 前端與 API 基礎",
       "count": 15
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 14
+      "count": 13
+    },
+    {
+      "system": "TECH",
+      "type": "P01 競品與產品更新",
+      "count": 11
     },
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 11
+      "count": 10
     },
     {
       "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 7
+      "count": 9
     },
     {
       "system": "TECH",
-      "type": "U01 UI/UX 設計案例",
+      "type": "T02 產品架構與資料模型",
+      "count": 4
+    },
+    {
+      "system": "PMS",
+      "type": "A01 AI 工具與工作流",
       "count": 4
     }
   ],
   "top_articles": [
-    {
-      "id": "art_6eef0adb0b",
-      "title": "AI for sales call prep: A step-by-step workflow",
-      "score": 82,
-      "source": "BRAND/HubSpot·Sales",
-      "brands": [
-        "HubSpot"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-09T17:10:02+00:00",
-      "url": "https://blog.hubspot.com/sales/ai-sales-call-prep",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
     {
       "id": "art_298ae1fd26",
       "title": "Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion - TradingView",
@@ -177,34 +161,51 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
     },
     {
-      "id": "art_e88c3fbce2",
-      "title": "HubSpot's Returning Founder Plans AI and Pricing Overhaul After Admitting Company Fell Behind - NewsBreak: Local News & Alerts",
+      "id": "art_cc59e64326",
+      "title": "What Is Salesforce? The CRM, Its Clouds, Prices and AI - Digital Boom",
       "score": 81,
-      "source": "HubSpot",
+      "source": "Salesforce",
       "brands": [
-        "HubSpot"
+        "HubSpot",
+        "Salesforce"
       ],
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-12T09:37:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRXdWZ3dFdTFJamU3NVFZUGRhQTdWLWJhajgxZDRCSmFlOE5kdGdHREYzWkthU1AtdHVFdTlLUmRjWVBtal9YT3A0eWJZRWJSUXRSc0Q3OWdWaGg0YUZvSUd3M2c5akltWExWT2lBejNBajhBN0c2NjlxY01sNTZTMTIxWUtVZ284N1VCNGNrMXdJWGtxT2lXd29hdU54UmMxc3RhT3AxektRR3BlMHhnVXFVd1lDOVY1LTljX1lnaEViVzhzSk4zTFl5Z3FtX1BZNVp3S0V5VmhWMFplYkhuaGRuSE9xZ0lLU2c?oc=5",
+      "date": "2026-12-14T03:36:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44a2oyUzFNcG1Ldzg0Z2oxNW9VRzR3UFNuaHZ1RGVjOHZiM1dObUVzQVZmRHljTDk4NEktZVZFS2VmeDJVVVpBSk8yYW5YNGhHeDRncTVTelNQN280QkNwSnBZZw?oc=5",
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_34473bc2a9",
-      "title": "Amex and Resy Just Launched a Genius New Feature for Couples and Friends Who Can Never Agree on Where to Eat - Parade Magazine",
-      "score": 80,
-      "source": "Resy",
+      "id": "art_eac655c313",
+      "title": "What should a CRM, CMS and analytics checklist cover for marketing automation integration?1",
+      "score": 81,
+      "source": "Medium-MarTech",
       "brands": [
-        "Resy"
+        "HubSpot"
+      ],
+      "types": [
+        "A01 AI 工具與工作流",
+        "T02 產品架構與資料模型"
+      ],
+      "date": "2026-12-14T09:06:17+00:00",
+      "url": "https://medium.com/@code.peddle/what-should-a-crm-cms-and-analytics-checklist-cover-for-marketing-automation-integration-1-0c6f7e760e7e?source=rss------martech-5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_d0dcf0f8f3",
+      "title": "SmallBusinessLoans推出由Salesforce驅動的AI智能助手Alto，旨在革新小型企業市場體驗 - 富途牛牛",
+      "score": 80,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
       ],
       "types": [
         "P01 競品與產品更新"
       ],
-      "date": "2026-12-11T15:10:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTEpoSXJfYzk0dDBpSnl0MHRkX0FGU3ZLMEpHdEsxblFTMXU1M0VUUzRESUpKZXc4cGdGelVGajFmVVR1TjhYSmduR3Y0bnpxTWpILVhHSThtUldUZVlVRk1IZHY0QWxYSVF1RlAwTGlMOHU5b0lLXzhRRGc2ZlhFYnJQdXBjVG5md0dDWVltZGwteXpzSldLZkxYNjFtVHA1Wk1oYjBqSnRtMk4xaUxEX0xBVE8ta3piaVktSlJaQnl2ak5vUGhINFI0QU4?oc=5",
-      "recommendation_reason": "追蹤品牌 Resy 的更新；歸類於「競品/產品更新」；近 3 天發布"
+      "date": "2026-12-08T14:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ09lRl9IRThuREVHOGh5Q3hUN2h6cDFBTFdDQklIcFZ6RVJXd3hQQkFEZW9GTVlzWU1QUTZoeDZkb2VOYWltQWlHMnhwb3BNeE9HMjRaclFMUWthSWhUc3RvODhZbENCejgyVUpDYXpSRjRHd3VNMlJVNDEtem9KSEtGR25wM3dYYlNtaEdHOFlVRkZpTHlPYTlLcmlwdGVsSW1fUWR2eFNnb05iQ1hMbUl3?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 1 週發布"
     }
   ]
 }
