@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T12:09:31.000172",
+  "generated_at": "2026-12-17T06:58:08.158655",
   "window_days": 7,
-  "total": 240,
-  "priority_count": 70,
+  "total": 249,
+  "priority_count": 78,
   "by_system": {
-    "CRM": 98,
-    "TECH": 85,
-    "PMS": 25,
-    "FBM": 32
+    "CRM": 96,
+    "TECH": 91,
+    "FBM": 34,
+    "PMS": 29
   },
   "top_brands": [
     {
@@ -16,38 +16,38 @@
     },
     {
       "brand": "Salesforce",
-      "count": 31
+      "count": 30
     },
     {
       "brand": "Resy",
-      "count": 23
-    },
-    {
-      "brand": "Zoho CRM",
-      "count": 9
+      "count": 25
     },
     {
       "brand": "RateGain",
-      "count": 9
+      "count": 10
     },
     {
       "brand": "Guesty",
-      "count": 6
+      "count": 8
     },
     {
-      "brand": "OpenTable",
+      "brand": "Zoho CRM",
       "count": 6
-    },
-    {
-      "brand": "Stripe",
-      "count": 4
     },
     {
       "brand": "Cloudbeds",
-      "count": 4
+      "count": 5
     },
     {
       "brand": "Mews",
+      "count": 5
+    },
+    {
+      "brand": "OpenTable",
+      "count": 5
+    },
+    {
+      "brand": "inline",
       "count": 4
     }
   ],
@@ -58,15 +58,15 @@
     },
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 101
+      "count": 111
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 22
+      "count": 19
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 16
+      "count": 18
     },
     {
       "type": "T02 產品架構與資料模型",
@@ -81,27 +81,27 @@
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 68
+      "count": 72
+    },
+    {
+      "system": "CRM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 50
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 46
-    },
-    {
-      "system": "CRM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 46
+      "count": 43
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 28
+      "count": 33
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 20
+      "count": 23
     },
     {
       "system": "TECH",
@@ -111,29 +111,61 @@
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 13
+      "count": 14
     },
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 7
-    },
-    {
-      "system": "CRM",
-      "type": "P01 競品與產品更新",
       "count": 6
     },
     {
       "system": "CRM",
       "type": "T02 產品架構與資料模型",
-      "count": 4
+      "count": 5
+    },
+    {
+      "system": "CRM",
+      "type": "P01 競品與產品更新",
+      "count": 5
     }
   ],
   "top_articles": [
     {
+      "id": "art_ec3b642c53",
+      "title": "Salesforce unveils new Marketing Cloud portfolio for AI era - CIO",
+      "score": 91,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-16T13:05:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmdjQTdBdmVOOEY2MUhDVjhvejFnZzlIdDNhV3JZNThCUFhrZkNFLWZzWm5CU2tkRE83YWZCSmJhZmpKcmEzWENBaUc4aFVtdHl0ZzhPRzkyNF9SSGUzOEMzZ2NjQ3dFR0dTcVRuUExESTg1eGdnYjBNSFBWU1oyemhocENXWExyYl9EYVZveHVsdWhHZERhVEctVjVENzdNT2c?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_dbd53e7d93",
+      "title": "Salesforce Adds AI Brand Tracking and Campaign Agents - CMSWire",
+      "score": 91,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-16T20:34:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGtxN3ZFcjZDWDk5WDRyTzBnQVVwaEpWNGNyZFI3aHIwcS11UzlsMURKbHo3aEFrVlhHbVlleUdBX044dTh4RmdnSnY3Y0NxS1lZSno4SXAyaTdzV0lYQWI1bjNHalNCdjFTU3ZyalBJRjVjdGRhaDZoWU5HTHZkUzhHYXhKYno0OEEwNTBwZWt2NmJ1VkJ1aUQySHZvRkh3Z3d4aw?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
       "id": "art_1448b13735",
       "title": "App Spotlight: Proposal.biz for Zoho CRM",
-      "score": 88,
+      "score": 86,
       "source": "BRAND/Zoho",
       "brands": [
         "HubSpot",
@@ -151,7 +183,7 @@
     {
       "id": "art_cd870ec261",
       "title": "Salesforce World Tour: Essentials Taipei 2026 圓滿落幕！ 從 Agentic AI 落地到精準變現ROI，跨產業直擊企業轉型下一步 - iThome",
-      "score": 85,
+      "score": 83,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -166,7 +198,7 @@
     {
       "id": "art_a51619db68",
       "title": "Salesforce 攜手 Google 推 Geminiforce，消費端 Gemini 代理同步亮相 - BigGo 財經",
-      "score": 85,
+      "score": 83,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -177,37 +209,6 @@
       "date": "2026-12-15T01:05:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qMjBYRXlOMGQ2YU1LSmlZa09FNmo5eEp3YVZramFZMTNaSkxDYTFVZFFoZUdfUTlEN0V6aVhIalB1aE5JQklaQThKRDhPVmtNLURBVm9JdXpGdVctdjRMd1ZxMFhLSXk1a19EWGZVLXB4WGJEbVZ6bGhn?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_0a89945a4a",
-      "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
-      "score": 84,
-      "source": "BRAND/Stripe",
-      "brands": [
-        "Stripe"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
-      "recommendation_reason": "追蹤品牌 Stripe 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_00494b9f97",
-      "title": "Two Years After Going Live, Match-Trade and Techysquad Formalise CRM Integration - TradingView",
-      "score": 81,
-      "source": "Monday CRM",
-      "brands": [
-        "HubSpot"
-      ],
-      "types": [
-        "T02 產品架構與資料模型"
-      ],
-      "date": "2026-12-14T20:35:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSUtkbFlTWkRRSExPOGk2b0NqMzRJRTV0MVNHRXcwS2tEYXpLZElsQ0t6dWV5N0YtQUt6YThRMHI5VVRxVWVuRnZteFU0VXE5MU5DTDVKWC1mYkJkREhad2RjSWdtUWJxTmNESUtldmFwVHZaSHlHTkN6cFluaFRLa1o0SnVRTU1rQm80blFCV3ZreEpDRGJvZWFTT2NBTHBueV9GRndkYm1OZDVzUFQxM2ppdEx6N1pQRFlPLUkzMjNXOUdqYWdpSkZRYi12TzcwX2NmUV9vTHVGV192?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「產品架構」；近 3 天發布"
     }
   ]
 }
