@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T06:01:15.188649",
+  "generated_at": "2026-12-20T05:59:35.455348",
   "window_days": 7,
-  "total": 244,
-  "priority_count": 73,
+  "total": 239,
+  "priority_count": 49,
   "by_system": {
-    "CRM": 104,
-    "TECH": 87,
-    "PMS": 23,
-    "FBM": 31
+    "CRM": 100,
+    "TECH": 88,
+    "PMS": 20,
+    "FBM": 32
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 64
+      "count": 61
     },
     {
       "brand": "Salesforce",
@@ -23,20 +23,16 @@
       "count": 27
     },
     {
-      "brand": "Guesty",
-      "count": 7
-    },
-    {
       "brand": "Zoho CRM",
-      "count": 6
+      "count": 8
     },
     {
       "brand": "RateGain",
       "count": 6
     },
     {
-      "brand": "Cloudbeds",
-      "count": 5
+      "brand": "Guesty",
+      "count": 6
     },
     {
       "brand": "OpenTable",
@@ -47,6 +43,10 @@
       "count": 4
     },
     {
+      "brand": "Cloudbeds",
+      "count": 4
+    },
+    {
       "brand": "Mews",
       "count": 4
     }
@@ -54,11 +54,11 @@
   "top_types": [
     {
       "type": "A01 AI 工具與工作流",
-      "count": 117
+      "count": 114
     },
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 105
+      "count": 103
     },
     {
       "type": "P01 競品與產品更新",
@@ -66,11 +66,11 @@
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 18
+      "count": 16
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 7
+      "count": 8
     },
     {
       "type": "U01 UI/UX 設計案例",
@@ -81,47 +81,47 @@
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 65
+      "count": 67
+    },
+    {
+      "system": "CRM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 49
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 50
-    },
-    {
-      "system": "CRM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 50
+      "count": 45
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 31
+      "count": 32
     },
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 22
+      "count": 21
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 19
+      "count": 16
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 15
+      "count": 13
     },
     {
       "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 6
+      "count": 7
     },
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 6
+      "count": 7
     },
     {
       "system": "CRM",
@@ -193,20 +193,22 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_d13f095394",
-      "title": "Salesforce rebuilds Marketing Cloud for AI era - https://marketingreport.one/",
-      "score": 85,
-      "source": "Salesforce",
+      "id": "art_1448b13735",
+      "title": "App Spotlight: Proposal.biz for Zoho CRM",
+      "score": 84,
+      "source": "BRAND/Zoho",
       "brands": [
-        "Salesforce"
+        "HubSpot",
+        "Zoho CRM"
       ],
       "types": [
+        "P01 競品與產品更新",
         "A01 AI 工具與工作流",
-        "T01 前端與 API 基礎"
+        "T02 產品架構與資料模型"
       ],
-      "date": "2026-12-17T10:05:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXVPX0ZoR2lqdXJfUEs0OS1VTllDSzRRT0VOd0dscnR3b0Zid1NyMnYxV2dTSGp2NV9hbGJEQTZTeWxnWHhQS2xHQ0lndTF0NW5WY1FNQnhQajVDQTJJdEl5UzRRRTJXZnFwdDdmWHlPSzRKcVZ2Y2p0MjM0RUEyd0JhWGswMlozUm9COVJmZTRReVRHX2tfdl82bUQ?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "date": "2026-12-14T18:29:48+00:00",
+      "url": "https://www.zoho.com/blog/marketplace/app-spotlight-proposal-biz-for-zoho-crm.html",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 1 週發布"
     }
   ]
 }
