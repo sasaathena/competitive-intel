@@ -1,38 +1,42 @@
 {
-  "generated_at": "2026-12-20T05:59:35.455348",
+  "generated_at": "2026-12-21T06:57:00.612085",
   "window_days": 7,
-  "total": 239,
-  "priority_count": 49,
+  "total": 232,
+  "priority_count": 32,
   "by_system": {
-    "CRM": 100,
-    "TECH": 88,
-    "PMS": 20,
-    "FBM": 32
+    "CRM": 88,
+    "FBM": 31,
+    "TECH": 92,
+    "PMS": 22
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 61
-    },
-    {
-      "brand": "Salesforce",
-      "count": 34
+      "count": 62
     },
     {
       "brand": "Resy",
-      "count": 27
+      "count": 26
+    },
+    {
+      "brand": "Salesforce",
+      "count": 22
     },
     {
       "brand": "Zoho CRM",
-      "count": 8
+      "count": 9
     },
     {
-      "brand": "RateGain",
-      "count": 6
+      "brand": "Cloudbeds",
+      "count": 7
     },
     {
       "brand": "Guesty",
       "count": 6
+    },
+    {
+      "brand": "RateGain",
+      "count": 5
     },
     {
       "brand": "OpenTable",
@@ -40,33 +44,29 @@
     },
     {
       "brand": "Stripe",
-      "count": 4
-    },
-    {
-      "brand": "Cloudbeds",
-      "count": 4
+      "count": 3
     },
     {
       "brand": "Mews",
-      "count": 4
+      "count": 3
     }
   ],
   "top_types": [
     {
       "type": "A01 AI 工具與工作流",
-      "count": 114
+      "count": 112
     },
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 103
+      "count": 101
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 28
+      "count": 19
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 16
+      "count": 17
     },
     {
       "type": "T02 產品架構與資料模型",
@@ -74,124 +74,62 @@
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 1
+      "count": 3
     }
   ],
   "top_combos": [
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 67
+      "count": 74
     },
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 49
+      "count": 45
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 45
+      "count": 36
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 32
-    },
-    {
-      "system": "TECH",
-      "type": "P01 競品與產品更新",
-      "count": 21
+      "count": 31
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 16
+      "count": 18
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 13
+      "count": 15
     },
     {
-      "system": "CRM",
+      "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 7
+      "count": 14
     },
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 7
+      "count": 8
     },
     {
       "system": "CRM",
       "type": "T02 產品架構與資料模型",
       "count": 5
+    },
+    {
+      "system": "CRM",
+      "type": "P01 競品與產品更新",
+      "count": 5
     }
   ],
   "top_articles": [
-    {
-      "id": "art_ec3b642c53",
-      "title": "Salesforce unveils new Marketing Cloud portfolio for AI era - CIO",
-      "score": 89,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-16T13:05:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmdjQTdBdmVOOEY2MUhDVjhvejFnZzlIdDNhV3JZNThCUFhrZkNFLWZzWm5CU2tkRE83YWZCSmJhZmpKcmEzWENBaUc4aFVtdHl0ZzhPRzkyNF9SSGUzOEMzZ2NjQ3dFR0dTcVRuUExESTg1eGdnYjBNSFBWU1oyemhocENXWExyYl9EYVZveHVsdWhHZERhVEctVjVENzdNT2c?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_dbd53e7d93",
-      "title": "Salesforce Adds AI Brand Tracking and Campaign Agents - CMSWire",
-      "score": 89,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "P01 競品與產品更新",
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-16T20:34:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGtxN3ZFcjZDWDk5WDRyTzBnQVVwaEpWNGNyZFI3aHIwcS11UzlsMURKbHo3aEFrVlhHbVlleUdBX044dTh4RmdnSnY3Y0NxS1lZSno4SXAyaTdzV0lYQWI1bjNHalNCdjFTU3ZyalBJRjVjdGRhaDZoWU5HTHZkUzhHYXhKYno0OEEwNTBwZWt2NmJ1VkJ1aUQySHZvRkh3Z3d4aw?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_882c5995b1",
-      "title": "【財報電話會議】Salesforce再創史上最強單季，AI Agent化浪潮推升營收與客戶擴張！ - CMoney投資網誌",
-      "score": 85,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-18T07:33:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRE1fWlFtUmJCNlQ5VVAwam83azU4NWpsWFVTUzlaYlhJRFptNC1VekVuOWY0Ym43MUMwVHJlT2NnOHVLZE9XRXlicHVXQnlMa25MbzhsTGxxSThoTk1YUDVkMk40UTM4RlJpMURhaGwtZlk4WmRrZkFyUk8xZEZMa0JyVUxlMUppNzVSLVl3?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_fcefa9d1f3",
-      "title": "‘AI Is Accelerating, Security Has To Outrun It’ — Salesforce CEO Says After Company Flags 12X Increase In Attempts To Steal Customer Data - TradingView",
-      "score": 85,
-      "source": "Monday CRM",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-18T08:19:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUlpad2M1SFQ5MFJCbFBYc3N3ZHJjVVMycC1aaERkYjM1SGF2bUpqVnZ5clZFaVBkYlRLMUkxazlPOE1SQlRMNnBJQmFBNmZOSmpuaVJWa253YUxqYjFYeV9PNDYyT2tSVlhsZXdhcXlQRkxhNldycTY5QjR0VUxtWU5BNHBITDZ3b3ZPTzllWFhUMU9oX0g5dFBEdDQ5MS1CY1JORWVTdkpIRURZZ00tNW5QOUtVQVUtaGF3OEUtOGtlMGIyLUZGX1FuZEVWQ2REb3poVDVQeXF2cGRKMXVWRFJVbVcxN2lvUmh4a25FYjkzcUEtQ05DTmhUN2g5VTBOVWpKR2VnUG0yQWVTeU5hVVFKRl9oODZhQlRWSw?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
     {
       "id": "art_1448b13735",
       "title": "App Spotlight: Proposal.biz for Zoho CRM",
@@ -209,6 +147,66 @@
       "date": "2026-12-14T18:29:48+00:00",
       "url": "https://www.zoho.com/blog/marketplace/app-spotlight-proposal-biz-for-zoho-crm.html",
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 1 週發布"
+    },
+    {
+      "id": "art_882c5995b1",
+      "title": "【財報電話會議】Salesforce再創史上最強單季，AI Agent化浪潮推升營收與客戶擴張！ - CMoney投資網誌",
+      "score": 83,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-18T07:33:06+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRE1fWlFtUmJCNlQ5VVAwam83azU4NWpsWFVTUzlaYlhJRFptNC1VekVuOWY0Ym43MUMwVHJlT2NnOHVLZE9XRXlicHVXQnlMa25MbzhsTGxxSThoTk1YUDVkMk40UTM4RlJpMURhaGwtZlk4WmRrZkFyUk8xZEZMa0JyVUxlMUppNzVSLVl3?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_fcefa9d1f3",
+      "title": "‘AI Is Accelerating, Security Has To Outrun It’ — Salesforce CEO Says After Company Flags 12X Increase In Attempts To Steal Customer Data - TradingView",
+      "score": 83,
+      "source": "Monday CRM",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-18T08:19:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUlpad2M1SFQ5MFJCbFBYc3N3ZHJjVVMycC1aaERkYjM1SGF2bUpqVnZ5clZFaVBkYlRLMUkxazlPOE1SQlRMNnBJQmFBNmZOSmpuaVJWa253YUxqYjFYeV9PNDYyT2tSVlhsZXdhcXlQRkxhNldycTY5QjR0VUxtWU5BNHBITDZ3b3ZPTzllWFhUMU9oX0g5dFBEdDQ5MS1CY1JORWVTdkpIRURZZ00tNW5QOUtVQVUtaGF3OEUtOGtlMGIyLUZGX1FuZEVWQ2REb3poVDVQeXF2cGRKMXVWRFJVbVcxN2lvUmh4a25FYjkzcUEtQ05DTmhUN2g5VTBOVWpKR2VnUG0yQWVTeU5hVVFKRl9oODZhQlRWSw?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_cd870ec261",
+      "title": "Salesforce World Tour: Essentials Taipei 2026 圓滿落幕！ 從 Agentic AI 落地到精準變現ROI，跨產業直擊企業轉型下一步 - iThome",
+      "score": 81,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-15T05:00:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pcE8zLUpzdXctcmlhSVNqRkZrUGppYWFmYnVKbDByZ2l0aXItZTZFVlV6OUZOTkNtTUJoNjlMSFFZOXo2S201QW1wcw?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
+    },
+    {
+      "id": "art_b62f11e4ea",
+      "title": "Salesforce與漢陽大學合辦AI資料分析駭客松落幕，48人參賽 - BigGo 財經",
+      "score": 81,
+      "source": "Salesforce",
+      "brands": [
+        "Salesforce"
+      ],
+      "types": [
+        "U02 UX 研究與設計趨勢"
+      ],
+      "date": "2026-12-21T06:25:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4taVUyR2t2NmlrT1NWV1k0ZFRHN3RwdTFGanZFLUZMMGEtMjljaWh0a2d6NEE3TkdDaGtxcVl1U0ZxN1NPdkE3ZG1OTU9sV0ZBRXYzek9TM0F0MDNySDc1amdOYTBkVjFyS2lSZzNmYnFWcDhzenhRLU1B?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
     }
   ]
 }
