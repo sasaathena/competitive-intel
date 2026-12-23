@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-22T07:23:10.902247",
+  "generated_at": "2026-12-23T06:59:06.207939",
   "window_days": 7,
-  "total": 248,
-  "priority_count": 48,
+  "total": 206,
+  "priority_count": 47,
   "by_system": {
-    "CRM": 101,
-    "FBM": 32,
-    "TECH": 89,
-    "PMS": 28
+    "FBM": 25,
+    "CRM": 83,
+    "TECH": 78,
+    "PMS": 22
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 62
+      "count": 54
     },
     {
       "brand": "Salesforce",
-      "count": 36
+      "count": 25
     },
     {
       "brand": "Resy",
-      "count": 28
-    },
-    {
-      "brand": "Cloudbeds",
-      "count": 10
+      "count": 18
     },
     {
       "brand": "Zoho CRM",
       "count": 8
     },
     {
-      "brand": "Guesty",
-      "count": 6
+      "brand": "OpenTable",
+      "count": 7
+    },
+    {
+      "brand": "STAAH",
+      "count": 5
+    },
+    {
+      "brand": "SiteMinder",
+      "count": 5
     },
     {
       "brand": "RateGain",
       "count": 5
     },
     {
-      "brand": "OpenTable",
+      "brand": "Cloudbeds",
       "count": 5
     },
     {
-      "brand": "SiteMinder",
-      "count": 3
-    },
-    {
-      "brand": "STAAH",
-      "count": 3
+      "brand": "Guesty",
+      "count": 4
     }
   ],
   "top_types": [
     {
       "type": "A01 AI 工具與工作流",
-      "count": 116
+      "count": 97
     },
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 110
+      "count": 81
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 28
+      "count": 24
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 18
+      "count": 20
     },
     {
       "type": "T02 產品架構與資料模型",
@@ -81,37 +81,37 @@
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 67
+      "count": 52
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 48
+      "count": 45
     },
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 47
+      "count": 34
     },
     {
       "system": "FBM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 32
-    },
-    {
-      "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
       "count": 23
     },
     {
       "system": "TECH",
-      "type": "P01 競品與產品更新",
-      "count": 20
+      "type": "T01 前端與 API 基礎",
+      "count": 17
+    },
+    {
+      "system": "PMS",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 16
     },
     {
       "system": "TECH",
-      "type": "T01 前端與 API 基礎",
-      "count": 15
+      "type": "P01 競品與產品更新",
+      "count": 14
     },
     {
       "system": "TECH",
@@ -121,12 +121,12 @@
     {
       "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 7
+      "count": 5
     },
     {
-      "system": "CRM",
-      "type": "T02 產品架構與資料模型",
-      "count": 2
+      "system": "PMS",
+      "type": "P01 競品與產品更新",
+      "count": 3
     }
   ],
   "top_articles": [
@@ -163,9 +163,24 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 1 週發布"
     },
     {
+      "id": "art_cc0e7b5b4f",
+      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - 富途牛牛",
+      "score": 84,
+      "source": "OpenTable",
+      "brands": [
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-21T23:37:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmdoRERHa0E2UGZwcURDUkFvYWV1WDEwVm9QX1U2SmdnYTY3Y2FXaEdBSmJObW4tRU9Gc19kN0hMN1JUNkVEcy1HaW5VZDM1dDRrUGlkbC1lNnk2dGxOamNsbGtXMWViUWxCNkVwZVJ2NTV1QVJ5NUlHN0NNWlc2Q05kclUyZ1pmV1lnUXRQWWJ3Ym1GYlpHMHRxbVYzNVJ5OGlsbHBJZw?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
       "id": "art_882c5995b1",
       "title": "【財報電話會議】Salesforce再創史上最強單季，AI Agent化浪潮推升營收與客戶擴張！ - CMoney投資網誌",
-      "score": 83,
+      "score": 81,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -175,12 +190,12 @@
       ],
       "date": "2026-12-18T07:33:06+00:00",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRE1fWlFtUmJCNlQ5VVAwam83azU4NWpsWFVTUzlaYlhJRFptNC1VekVuOWY0Ym43MUMwVHJlT2NnOHVLZE9XRXlicHVXQnlMa25MbzhsTGxxSThoTk1YUDVkMk40UTM4RlJpMURhaGwtZlk4WmRrZkFyUk8xZEZMa0JyVUxlMUppNzVSLVl3?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
     },
     {
       "id": "art_fcefa9d1f3",
       "title": "‘AI Is Accelerating, Security Has To Outrun It’ — Salesforce CEO Says After Company Flags 12X Increase In Attempts To Steal Customer Data - TradingView",
-      "score": 83,
+      "score": 81,
       "source": "Monday CRM",
       "brands": [
         "Salesforce"
@@ -190,22 +205,7 @@
       ],
       "date": "2026-12-18T08:19:39+00:00",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUlpad2M1SFQ5MFJCbFBYc3N3ZHJjVVMycC1aaERkYjM1SGF2bUpqVnZ5clZFaVBkYlRLMUkxazlPOE1SQlRMNnBJQmFBNmZOSmpuaVJWa253YUxqYjFYeV9PNDYyT2tSVlhsZXdhcXlQRkxhNldycTY5QjR0VUxtWU5BNHBITDZ3b3ZPTzllWFhUMU9oX0g5dFBEdDQ5MS1CY1JORWVTdkpIRURZZ00tNW5QOUtVQVUtaGF3OEUtOGtlMGIyLUZGX1FuZEVWQ2REb3poVDVQeXF2cGRKMXVWRFJVbVcxN2lvUmh4a25FYjkzcUEtQ05DTmhUN2g5VTBOVWpKR2VnUG0yQWVTeU5hVVFKRl9oODZhQlRWSw?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_b62f11e4ea",
-      "title": "Salesforce與漢陽大學合辦AI資料分析駭客松落幕，48人參賽 - BigGo 財經",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "U02 UX 研究與設計趨勢"
-      ],
-      "date": "2026-12-21T06:25:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4taVUyR2t2NmlrT1NWV1k0ZFRHN3RwdTFGanZFLUZMMGEtMjljaWh0a2d6NEE3TkdDaGtxcVl1U0ZxN1NPdkE3ZG1OTU9sV0ZBRXYzek9TM0F0MDNySDc1amdOYTBkVjFyS2lSZzNmYnFWcDhzenhRLU1B?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
     }
   ]
 }
