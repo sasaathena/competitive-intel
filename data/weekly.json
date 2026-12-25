@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-24T07:06:19.394118",
+  "generated_at": "2026-12-25T07:28:39.705417",
   "window_days": 7,
   "total": 197,
-  "priority_count": 34,
+  "priority_count": 60,
   "by_system": {
-    "CRM": 84,
-    "TECH": 79,
-    "PMS": 15,
-    "FBM": 22
+    "FBM": 24,
+    "CRM": 86,
+    "TECH": 71,
+    "PMS": 20
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 45
+      "count": 53
     },
     {
       "brand": "Salesforce",
-      "count": 32
-    },
-    {
-      "brand": "Resy",
-      "count": 17
+      "count": 28
     },
     {
       "brand": "Zoho CRM",
-      "count": 12
+      "count": 13
+    },
+    {
+      "brand": "Resy",
+      "count": 10
+    },
+    {
+      "brand": "OpenTable",
+      "count": 9
+    },
+    {
+      "brand": "STAAH",
+      "count": 5
     },
     {
       "brand": "SiteMinder",
       "count": 5
     },
     {
-      "brand": "OpenTable",
-      "count": 5
-    },
-    {
-      "brand": "STAAH",
+      "brand": "Mews",
       "count": 4
     },
     {
-      "brand": "RateGain",
+      "brand": "inline",
       "count": 3
     },
     {
       "brand": "Hostaway",
-      "count": 2
-    },
-    {
-      "brand": "Guesty",
-      "count": 2
+      "count": 3
     }
   ],
   "top_types": [
     {
-      "type": "A01 AI 工具與工作流",
-      "count": 90
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 88
     },
     {
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 85
+      "type": "A01 AI 工具與工作流",
+      "count": 71
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 20
+      "count": 21
     },
     {
       "type": "T01 前端與 API 基礎",
@@ -70,48 +70,48 @@
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 5
+      "count": 6
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 4
+      "count": 3
     }
   ],
   "top_combos": [
     {
-      "system": "TECH",
-      "type": "A01 AI 工具與工作流",
-      "count": 57
-    },
-    {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 45
+      "count": 49
+    },
+    {
+      "system": "TECH",
+      "type": "A01 AI 工具與工作流",
+      "count": 40
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 33
+      "count": 31
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 22
+      "count": 20
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 18
-    },
-    {
-      "system": "TECH",
-      "type": "P01 競品與產品更新",
-      "count": 14
+      "count": 17
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 12
+      "count": 14
+    },
+    {
+      "system": "TECH",
+      "type": "P01 競品與產品更新",
+      "count": 13
     },
     {
       "system": "TECH",
@@ -119,14 +119,14 @@
       "count": 9
     },
     {
-      "system": "CRM",
+      "system": "FBM",
       "type": "P01 競品與產品更新",
       "count": 4
     },
     {
-      "system": "TECH",
+      "system": "PMS",
       "type": "T02 產品架構與資料模型",
-      "count": 2
+      "count": 3
     }
   ],
   "top_articles": [
@@ -148,19 +148,49 @@
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UIUX 設計案例」；近 3 天發布"
     },
     {
-      "id": "art_882c5995b1",
-      "title": "【財報電話會議】Salesforce再創史上最強單季，AI Agent化浪潮推升營收與客戶擴張！ - CMoney投資網誌",
-      "score": 81,
-      "source": "Salesforce",
+      "id": "art_cc0e7b5b4f",
+      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - 富途牛牛",
+      "score": 82,
+      "source": "OpenTable",
       "brands": [
-        "Salesforce"
+        "OpenTable"
       ],
       "types": [
-        "A01 AI 工具與工作流"
+        "P01 競品與產品更新"
       ],
-      "date": "2026-12-18T07:33:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRE1fWlFtUmJCNlQ5VVAwam83azU4NWpsWFVTUzlaYlhJRFptNC1VekVuOWY0Ym43MUMwVHJlT2NnOHVLZE9XRXlicHVXQnlMa25MbzhsTGxxSThoTk1YUDVkMk40UTM4RlJpMURhaGwtZlk4WmRrZkFyUk8xZEZMa0JyVUxlMUppNzVSLVl3?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
+      "date": "2026-12-21T23:37:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmdoRERHa0E2UGZwcURDUkFvYWV1WDEwVm9QX1U2SmdnYTY3Y2FXaEdBSmJObW4tRU9Gc19kN0hMN1JUNkVEcy1HaW5VZDM1dDRrUGlkbC1lNnk2dGxOamNsbGtXMWViUWxCNkVwZVJ2NTV1QVJ5NUlHN0NNWlc2Q05kclUyZ1pmV1lnUXRQWWJ3Ym1GYlpHMHRxbVYzNVJ5OGlsbHBJZw?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_c1f1f7e6fd",
+      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - Moomoo",
+      "score": 82,
+      "source": "OpenTable",
+      "brands": [
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-21T22:34:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEpHNUpyQ1RmeEgyM2xsNDJIdnpwRW5UU1dELXR5b3YwUThpenkzWXQ5MDdpOWZiUmp2cG96NEN6d3hKeGRXZGtWZFVybmZITjVfS1dkdHJmalplQXllaE1NUGhDdGJvZ0JhQ3RqUjhuLXNYNlQ1am10dTRfNjBDaWpNZXFaN3AwRlhhRWFnWkFfQlBhdlphR1pNSk9YOFIxbU96VmtPeGlFbkV0Tl9R?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_4288b1cca7",
+      "title": "OpenTable Launches Visa Gift Card for US Restaurants and Bars - 富途牛牛",
+      "score": 82,
+      "source": "OpenTable",
+      "brands": [
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-22T09:45:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXRkOGhFUjVzVW1nMlZZQ0RMM193dm9Lek1MVlplS0JrdW5teUtuSFVUdWpKRFZPRzU1c3Zxa29NVXhQUmtlRUVLb3JoRWhoODZYS0xfckFHa2luQnMtd0o2b3lhM2U0NUdBcjloOVYzV3RHR09XeFlnQllJZGVJYXpyd1QyS0NxVnFtc0JBNmZxanBOSEY0bVgxbEZhcWU4Vkg3U2N6aw?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
       "id": "art_fcefa9d1f3",
@@ -176,37 +206,6 @@
       "date": "2026-12-18T08:19:39+00:00",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUlpad2M1SFQ5MFJCbFBYc3N3ZHJjVVMycC1aaERkYjM1SGF2bUpqVnZ5clZFaVBkYlRLMUkxazlPOE1SQlRMNnBJQmFBNmZOSmpuaVJWa253YUxqYjFYeV9PNDYyT2tSVlhsZXdhcXlQRkxhNldycTY5QjR0VUxtWU5BNHBITDZ3b3ZPTzllWFhUMU9oX0g5dFBEdDQ5MS1CY1JORWVTdkpIRURZZ00tNW5QOUtVQVUtaGF3OEUtOGtlMGIyLUZGX1FuZEVWQ2REb3poVDVQeXF2cGRKMXVWRFJVbVcxN2lvUmh4a25FYjkzcUEtQ05DTmhUN2g5VTBOVWpKR2VnUG0yQWVTeU5hVVFKRl9oODZhQlRWSw?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
-    },
-    {
-      "id": "art_d13f095394",
-      "title": "Salesforce rebuilds Marketing Cloud for AI era - https://marketingreport.one/",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流",
-        "T01 前端與 API 基礎"
-      ],
-      "date": "2026-12-17T10:05:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXVPX0ZoR2lqdXJfUEs0OS1VTllDSzRRT0VOd0dscnR3b0Zid1NyMnYxV2dTSGp2NV9hbGJEQTZTeWxnWHhQS2xHQ0lndTF0NW5WY1FNQnhQajVDQTJJdEl5UzRRRTJXZnFwdDdmWHlPSzRKcVZ2Y2p0MjM0RUEyd0JhWGswMlozUm9COVJmZTRReVRHX2tfdl82bUQ?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
-    },
-    {
-      "id": "art_0d8cb967af",
-      "title": "Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy - CX Today",
-      "score": 81,
-      "source": "Salesforce",
-      "brands": [
-        "Salesforce"
-      ],
-      "types": [
-        "A01 AI 工具與工作流"
-      ],
-      "date": "2026-12-22T09:03:23+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeWNBZ19tVnV5eDhaYlZicnBEOHRDV0dPWmZReHlXS09HTjNPcTB0b3RzbkQwRTNpczNqZ2Jkbkt5d0tMUWtEaEx2SF9YbmppcldVRWpZVlFZbkYwTHVnUmlVekdwcUFoN0lFdXlwM25qaHRfRVZmRmlZdEVSbGVNNWhhZ3dTSVBDYTNOb0d4cw?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     }
   ]
 }
