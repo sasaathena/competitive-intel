@@ -1,45 +1,37 @@
 {
-  "generated_at": "2026-12-25T07:28:39.705417",
+  "generated_at": "2026-12-26T07:03:37.097753",
   "window_days": 7,
-  "total": 197,
-  "priority_count": 60,
+  "total": 174,
+  "priority_count": 44,
   "by_system": {
-    "FBM": 24,
-    "CRM": 86,
-    "TECH": 71,
+    "FBM": 17,
+    "CRM": 71,
+    "TECH": 70,
     "PMS": 20
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 53
+      "count": 42
     },
     {
       "brand": "Salesforce",
-      "count": 28
+      "count": 23
     },
     {
       "brand": "Zoho CRM",
       "count": 13
     },
     {
-      "brand": "Resy",
-      "count": 10
-    },
-    {
       "brand": "OpenTable",
-      "count": 9
-    },
-    {
-      "brand": "STAAH",
-      "count": 5
+      "count": 8
     },
     {
       "brand": "SiteMinder",
-      "count": 5
+      "count": 4
     },
     {
-      "brand": "Mews",
+      "brand": "Cloudbeds",
       "count": 4
     },
     {
@@ -49,28 +41,36 @@
     {
       "brand": "Hostaway",
       "count": 3
+    },
+    {
+      "brand": "Resy",
+      "count": 3
+    },
+    {
+      "brand": "Mews",
+      "count": 3
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 88
+      "count": 76
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 71
+      "count": 63
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 21
+      "count": 23
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 19
+      "count": 20
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 6
+      "count": 8
     },
     {
       "type": "U01 UI/UX 設計案例",
@@ -81,7 +81,7 @@
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 49
+      "count": 44
     },
     {
       "system": "TECH",
@@ -91,12 +91,7 @@
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 31
-    },
-    {
-      "system": "FBM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 20
+      "count": 21
     },
     {
       "system": "TECH",
@@ -104,19 +99,24 @@
       "count": 17
     },
     {
-      "system": "PMS",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 14
-    },
-    {
       "system": "TECH",
       "type": "P01 競品與產品更新",
+      "count": 15
+    },
+    {
+      "system": "FBM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 13
+    },
+    {
+      "system": "PMS",
+      "type": "U02 UX 研究與設計趨勢",
       "count": 13
     },
     {
       "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 9
+      "count": 10
     },
     {
       "system": "FBM",
@@ -124,16 +124,16 @@
       "count": 4
     },
     {
-      "system": "PMS",
+      "system": "TECH",
       "type": "T02 產品架構與資料模型",
-      "count": 3
+      "count": 4
     }
   ],
   "top_articles": [
     {
       "id": "art_022595d008",
       "title": "AI sales automation n8n: a case study with Zoho CRM without overpayments - HiTech.Expert",
-      "score": 91,
+      "score": 89,
       "source": "Pipedrive",
       "brands": [
         "HubSpot",
@@ -146,36 +146,6 @@
       "date": "2026-12-23T09:57:28+00:00",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGSW5jWGlaRG85cE4tQlRrTGdOLWppTXM1SU9Fa0pUcEZ4ekhKV3JxX3d2NEFSS0dZUWl1S2hNMHFsQWpFU1phazZMRkZ5R2VrcXdJQmZYSkhqNjV1Z2ZRZnlybDNWVkxwTEZBRWxXYmZ6VFdMVjhv?oc=5",
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UIUX 設計案例」；近 3 天發布"
-    },
-    {
-      "id": "art_cc0e7b5b4f",
-      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - 富途牛牛",
-      "score": 82,
-      "source": "OpenTable",
-      "brands": [
-        "OpenTable"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-21T23:37:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmdoRERHa0E2UGZwcURDUkFvYWV1WDEwVm9QX1U2SmdnYTY3Y2FXaEdBSmJObW4tRU9Gc19kN0hMN1JUNkVEcy1HaW5VZDM1dDRrUGlkbC1lNnk2dGxOamNsbGtXMWViUWxCNkVwZVJ2NTV1QVJ5NUlHN0NNWlc2Q05kclUyZ1pmV1lnUXRQWWJ3Ym1GYlpHMHRxbVYzNVJ5OGlsbHBJZw?oc=5",
-      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
-    },
-    {
-      "id": "art_c1f1f7e6fd",
-      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - Moomoo",
-      "score": 82,
-      "source": "OpenTable",
-      "brands": [
-        "OpenTable"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-21T22:34:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEpHNUpyQ1RmeEgyM2xsNDJIdnpwRW5UU1dELXR5b3YwUThpenkzWXQ5MDdpOWZiUmp2cG96NEN6d3hKeGRXZGtWZFVybmZITjVfS1dkdHJmalplQXllaE1NUGhDdGJvZ0JhQ3RqUjhuLXNYNlQ1am10dTRfNjBDaWpNZXFaN3AwRlhhRWFnWkFfQlBhdlphR1pNSk9YOFIxbU96VmtPeGlFbkV0Tl9R?oc=5",
-      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
       "id": "art_4288b1cca7",
@@ -193,19 +163,49 @@
       "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_fcefa9d1f3",
-      "title": "‘AI Is Accelerating, Security Has To Outrun It’ — Salesforce CEO Says After Company Flags 12X Increase In Attempts To Steal Customer Data - TradingView",
+      "id": "art_2be7c55641",
+      "title": "Carlos Buelvas Expands Ventas Conscientes 2027 with Spanish-Language Sales Training and AI CRM Ecosystem - The Des Moines Register",
       "score": 81,
       "source": "Monday CRM",
       "brands": [
-        "Salesforce"
+        "HubSpot"
       ],
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-18T08:19:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUlpad2M1SFQ5MFJCbFBYc3N3ZHJjVVMycC1aaERkYjM1SGF2bUpqVnZ5clZFaVBkYlRLMUkxazlPOE1SQlRMNnBJQmFBNmZOSmpuaVJWa253YUxqYjFYeV9PNDYyT2tSVlhsZXdhcXlQRkxhNldycTY5QjR0VUxtWU5BNHBITDZ3b3ZPTzllWFhUMU9oX0g5dFBEdDQ5MS1CY1JORWVTdkpIRURZZ00tNW5QOUtVQVUtaGF3OEUtOGtlMGIyLUZGX1FuZEVWQ2REb3poVDVQeXF2cGRKMXVWRFJVbVcxN2lvUmh4a25FYjkzcUEtQ05DTmhUN2g5VTBOVWpKR2VnUG0yQWVTeU5hVVFKRl9oODZhQlRWSw?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 1 週發布"
+      "date": "2026-12-25T00:11:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcVhIZnhETlhkdkZqSm0yNkZkeDEtN3NfcDE5TF94TzV2SE9TNlJOX2FZX1lOYXdHQTBSb0ZyUzVGZWIwUGEzMzlCc3N3N1IxelRYSEZuZ091dHd1MTM4RG45S2ZJN1FzanVLQmQ4WkJ3TkJEcDRpN3NaSFZCWWdVaFJENEgwWU9JZlhYM0RVeXgyT2dsWFFHamJDTThPNHRzSnpLbEh2VnkwTnoxU2tOTGEwbjg0UHlpclZxSnFuV1FCdjJOYTZvTXBVeW5qblk5UlpUMzVYdDhlTVNOT25nZnNucXFsQnA0dkxjTlg1eUlzZ0E5Qm55a0lB?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+    },
+    {
+      "id": "art_cc0e7b5b4f",
+      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - 富途牛牛",
+      "score": 80,
+      "source": "OpenTable",
+      "brands": [
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-21T23:37:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmdoRERHa0E2UGZwcURDUkFvYWV1WDEwVm9QX1U2SmdnYTY3Y2FXaEdBSmJObW4tRU9Gc19kN0hMN1JUNkVEcy1HaW5VZDM1dDRrUGlkbC1lNnk2dGxOamNsbGtXMWViUWxCNkVwZVJ2NTV1QVJ5NUlHN0NNWlc2Q05kclUyZ1pmV1lnUXRQWWJ3Ym1GYlpHMHRxbVYzNVJ5OGlsbHBJZw?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 1 週發布"
+    },
+    {
+      "id": "art_c1f1f7e6fd",
+      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - Moomoo",
+      "score": 80,
+      "source": "OpenTable",
+      "brands": [
+        "OpenTable"
+      ],
+      "types": [
+        "P01 競品與產品更新"
+      ],
+      "date": "2026-12-21T22:34:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEpHNUpyQ1RmeEgyM2xsNDJIdnpwRW5UU1dELXR5b3YwUThpenkzWXQ5MDdpOWZiUmp2cG96NEN6d3hKeGRXZGtWZFVybmZITjVfS1dkdHJmalplQXllaE1NUGhDdGJvZ0JhQ3RqUjhuLXNYNlQ1am10dTRfNjBDaWpNZXFaN3AwRlhhRWFnWkFfQlBhdlphR1pNSk9YOFIxbU96VmtPeGlFbkV0Tl9R?oc=5",
+      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 1 週發布"
     }
   ]
 }
