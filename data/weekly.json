@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-28T07:48:00.463811",
+  "generated_at": "2026-12-29T07:58:30.383448",
   "window_days": 7,
-  "total": 166,
-  "priority_count": 27,
+  "total": 158,
+  "priority_count": 22,
   "by_system": {
-    "FBM": 15,
-    "CRM": 74,
-    "TECH": 61,
-    "PMS": 21
+    "TECH": 68,
+    "CRM": 65,
+    "PMS": 16,
+    "FBM": 11
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 43
+      "count": 42
     },
     {
       "brand": "Salesforce",
-      "count": 24
+      "count": 18
     },
     {
       "brand": "Zoho CRM",
-      "count": 13
+      "count": 12
     },
     {
       "brand": "OpenTable",
-      "count": 6
+      "count": 4
     },
     {
       "brand": "Resy",
@@ -35,42 +35,42 @@
       "count": 3
     },
     {
-      "brand": "Hostaway",
-      "count": 3
-    },
-    {
       "brand": "Mews",
       "count": 3
     },
     {
-      "brand": "SiteMinder",
-      "count": 3
+      "brand": "Hostaway",
+      "count": 2
     },
     {
-      "brand": "STAAH",
-      "count": 3
+      "brand": "inline",
+      "count": 2
+    },
+    {
+      "brand": "Cloudbeds",
+      "count": 2
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 81
+      "count": 67
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 61
+      "count": 65
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 20
+      "count": 19
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 13
+      "count": 18
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 5
+      "count": 6
     },
     {
       "type": "U01 UI/UX 設計案例",
@@ -79,34 +79,39 @@
   ],
   "top_combos": [
     {
-      "system": "CRM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 48
-    },
-    {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 38
+      "count": 46
+    },
+    {
+      "system": "CRM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 36
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 22
+      "count": 18
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 17
+      "count": 15
+    },
+    {
+      "system": "TECH",
+      "type": "P01 競品與產品更新",
+      "count": 12
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 15
+      "count": 12
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 13
+      "count": 11
     },
     {
       "system": "TECH",
@@ -114,19 +119,14 @@
       "count": 10
     },
     {
-      "system": "TECH",
+      "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 8
-    },
-    {
-      "system": "FBM",
-      "type": "P01 競品與產品更新",
-      "count": 2
+      "count": 5
     },
     {
       "system": "CRM",
-      "type": "T01 前端與 API 基礎",
-      "count": 2
+      "type": "T02 產品架構與資料模型",
+      "count": 4
     }
   ],
   "top_articles": [
@@ -148,9 +148,42 @@
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UIUX 設計案例」；近 1 週發布"
     },
     {
+      "id": "art_db6b85b8f6",
+      "title": "How to build AI agents without coding",
+      "score": 86,
+      "source": "BRAND/HubSpot·Marketing",
+      "brands": [
+        "HubSpot"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流",
+        "T01 前端與 API 基礎"
+      ],
+      "date": "2026-12-28T14:10:02+00:00",
+      "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
+      "id": "art_308449a9d3",
+      "title": "CRM Trends 2026–2027: 9 Key Shifts in Sales & Automation",
+      "score": 84,
+      "source": "Medium-HubSpot",
+      "brands": [
+        "HubSpot"
+      ],
+      "types": [
+        "P01 競品與產品更新",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-28T11:23:23+00:00",
+      "url": "https://medium.com/@4CRMs/crm-trends-2026-2027-9-key-shifts-in-sales-automation-b1531687a144?source=rss------hubspot-5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
+    },
+    {
       "id": "art_95c723f4bd",
       "title": "tripla news - MLQ.ai",
-      "score": 81,
+      "score": 79,
       "source": "tripla",
       "brands": [
         "tripla"
@@ -163,49 +196,19 @@
       "recommendation_reason": "追蹤品牌 tripla 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_c1f1f7e6fd",
-      "title": "OpenTable爲美國餐廳和酒吧推出Visa禮品卡 - Moomoo",
-      "score": 80,
-      "source": "OpenTable",
-      "brands": [
-        "OpenTable"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-21T22:34:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEpHNUpyQ1RmeEgyM2xsNDJIdnpwRW5UU1dELXR5b3YwUThpenkzWXQ5MDdpOWZiUmp2cG96NEN6d3hKeGRXZGtWZFVybmZITjVfS1dkdHJmalplQXllaE1NUGhDdGJvZ0JhQ3RqUjhuLXNYNlQ1am10dTRfNjBDaWpNZXFaN3AwRlhhRWFnWkFfQlBhdlphR1pNSk9YOFIxbU96VmtPeGlFbkV0Tl9R?oc=5",
-      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 1 週發布"
-    },
-    {
-      "id": "art_4288b1cca7",
-      "title": "OpenTable Launches Visa Gift Card for US Restaurants and Bars - 富途牛牛",
-      "score": 80,
-      "source": "OpenTable",
-      "brands": [
-        "OpenTable"
-      ],
-      "types": [
-        "P01 競品與產品更新"
-      ],
-      "date": "2026-12-22T09:45:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXRkOGhFUjVzVW1nMlZZQ0RMM193dm9Lek1MVlplS0JrdW5teUtuSFVUdWpKRFZPRzU1c3Zxa29NVXhQUmtlRUVLb3JoRWhoODZYS0xfckFHa2luQnMtd0o2b3lhM2U0NUdBcjloOVYzV3RHR09XeFlnQllJZGVJYXpyd1QyS0NxVnFtc0JBNmZxanBOSEY0bVgxbEZhcWU4Vkg3U2N6aw?oc=5",
-      "recommendation_reason": "追蹤品牌 OpenTable 的更新；歸類於「競品/產品更新」；近 1 週發布"
-    },
-    {
-      "id": "art_2be7c55641",
-      "title": "Carlos Buelvas Expands Ventas Conscientes 2027 with Spanish-Language Sales Training and AI CRM Ecosystem - The Des Moines Register",
-      "score": 79,
-      "source": "Monday CRM",
+      "id": "art_10365559e9",
+      "title": "Here's Why HubSpot (HUBS) is a Strong Value Stock - Nasdaq",
+      "score": 77,
+      "source": "HubSpot",
       "brands": [
         "HubSpot"
       ],
       "types": [
-        "A01 AI 工具與工作流"
+        "U02 UX 研究與設計趨勢"
       ],
-      "date": "2026-12-25T00:11:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcVhIZnhETlhkdkZqSm0yNkZkeDEtN3NfcDE5TF94TzV2SE9TNlJOX2FZX1lOYXdHQTBSb0ZyUzVGZWIwUGEzMzlCc3N3N1IxelRYSEZuZ091dHd1MTM4RG45S2ZJN1FzanVLQmQ4WkJ3TkJEcDRpN3NaSFZCWWdVaFJENEgwWU9JZlhYM0RVeXgyT2dsWFFHamJDTThPNHRzSnpLbEh2VnkwTnoxU2tOTGEwbjg0UHlpclZxSnFuV1FCdjJOYTZvTXBVeW5qblk5UlpUMzVYdDhlTVNOT25nZnNucXFsQnA0dkxjTlg1eUlzZ0E5Qm55a0lB?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "date": "2026-12-28T13:40:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3QxRWl5bGFYeXJKQ2ExRGM2VWhfM0ROOEQtaEJlN1JpWTZUa2JucWNIOXByY3dyTC0zX1JfSGdiMWdVOGdBU2V0Z2Z3X3dxUzNDN0g0VFdnWGNGVGI3Q0NCZXNwNUwwZHB5VlAxMll6bnhIYWwxejBwMFRpS3c5ZA?oc=5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
     }
   ]
 }
