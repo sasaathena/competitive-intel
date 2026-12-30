@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T07:58:30.383448",
+  "generated_at": "2026-12-30T07:41:27.690434",
   "window_days": 7,
-  "total": 158,
-  "priority_count": 22,
+  "total": 167,
+  "priority_count": 31,
   "by_system": {
-    "TECH": 68,
-    "CRM": 65,
-    "PMS": 16,
-    "FBM": 11
+    "CRM": 77,
+    "TECH": 73,
+    "PMS": 12,
+    "FBM": 7
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 42
+      "count": 53
     },
     {
       "brand": "Salesforce",
@@ -24,109 +24,97 @@
     },
     {
       "brand": "OpenTable",
-      "count": 4
-    },
-    {
-      "brand": "Resy",
-      "count": 4
-    },
-    {
-      "brand": "tripla",
-      "count": 3
+      "count": 5
     },
     {
       "brand": "Mews",
       "count": 3
     },
     {
-      "brand": "Hostaway",
+      "brand": "tripla",
       "count": 2
     },
     {
-      "brand": "inline",
-      "count": 2
-    },
-    {
-      "brand": "Cloudbeds",
+      "brand": "Resy",
       "count": 2
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 67
+      "count": 70
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 65
-    },
-    {
-      "type": "T01 前端與 API 基礎",
-      "count": 19
+      "count": 63
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 18
+      "count": 23
     },
     {
-      "type": "T02 產品架構與資料模型",
-      "count": 6
+      "type": "T01 前端與 API 基礎",
+      "count": 21
     },
     {
       "type": "U01 UI/UX 設計案例",
-      "count": 3
+      "count": 6
+    },
+    {
+      "type": "T02 產品架構與資料模型",
+      "count": 4
     }
   ],
   "top_combos": [
     {
-      "system": "TECH",
-      "type": "A01 AI 工具與工作流",
-      "count": 46
-    },
-    {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 36
+      "count": 44
+    },
+    {
+      "system": "TECH",
+      "type": "A01 AI 工具與工作流",
+      "count": 39
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 18
+      "count": 23
     },
     {
       "system": "TECH",
       "type": "T01 前端與 API 基礎",
-      "count": 15
+      "count": 18
     },
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 12
+      "count": 16
     },
     {
-      "system": "PMS",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 12
-    },
-    {
-      "system": "FBM",
+      "system": "TECH",
       "type": "U02 UX 研究與設計趨勢",
       "count": 11
     },
     {
-      "system": "TECH",
+      "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 10
+      "count": 9
     },
     {
       "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 5
+      "count": 7
+    },
+    {
+      "system": "FBM",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 7
     },
     {
       "system": "CRM",
-      "type": "T02 產品架構與資料模型",
-      "count": 4
+      "type": "U01 UI/UX 設計案例",
+      "count": 5
     }
   ],
   "top_articles": [
@@ -165,50 +153,51 @@
       "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_308449a9d3",
-      "title": "CRM Trends 2026–2027: 9 Key Shifts in Sales & Automation",
+      "id": "art_28ff51b69d",
+      "title": "Meta Ads lead generation case study: 138 leads at AED 14.49 for a Dubai business setup consultancy",
       "score": 84,
-      "source": "Medium-HubSpot",
+      "source": "Medium-CRM",
       "brands": [
         "HubSpot"
+      ],
+      "types": [
+        "U01 UI/UX 設計案例",
+        "A01 AI 工具與工作流"
+      ],
+      "date": "2026-12-30T07:02:22+00:00",
+      "url": "https://medium.com/deltivant/meta-ads-lead-generation-case-study-138-leads-at-aed-14-49-for-a-dubai-business-setup-consultancy-f8b1464aa70e?source=rss------crm-5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UIUX 設計案例」；近 3 天發布"
+    },
+    {
+      "id": "art_a5b693ed21",
+      "title": "Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity",
+      "score": 84,
+      "source": "BRAND/Salesforce",
+      "brands": [
+        "Salesforce"
       ],
       "types": [
         "P01 競品與產品更新",
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-28T11:23:23+00:00",
-      "url": "https://medium.com/@4CRMs/crm-trends-2026-2027-9-key-shifts-in-sales-automation-b1531687a144?source=rss------hubspot-5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
+      "date": "2026-12-29T14:00:00+00:00",
+      "url": "https://www.salesforce.com/blog/accessibility-by-design-governance/",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_95c723f4bd",
-      "title": "tripla news - MLQ.ai",
-      "score": 79,
-      "source": "tripla",
+      "id": "art_d5eca67dc7",
+      "title": "Beyond Go-Live: A Salesforce Implementation Service Built for the Agentic Boardroom - TechBullion",
+      "score": 81,
+      "source": "Salesforce",
       "brands": [
-        "tripla"
+        "Salesforce"
       ],
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-27T00:24:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9CMUFScU5ZaVo3YjBUQTR0Q2VNN1ZaeHJMaGJUSGU4V2pZek5EWVJ5NlRRal9MZFFCaFRLQzZKbVZ5WG1ZekE?oc=5",
-      "recommendation_reason": "追蹤品牌 tripla 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
-    },
-    {
-      "id": "art_10365559e9",
-      "title": "Here's Why HubSpot (HUBS) is a Strong Value Stock - Nasdaq",
-      "score": 77,
-      "source": "HubSpot",
-      "brands": [
-        "HubSpot"
-      ],
-      "types": [
-        "U02 UX 研究與設計趨勢"
-      ],
-      "date": "2026-12-28T13:40:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3QxRWl5bGFYeXJKQ2ExRGM2VWhfM0ROOEQtaEJlN1JpWTZUa2JucWNIOXByY3dyTC0zX1JfSGdiMWdVOGdBU2V0Z2Z3X3dxUzNDN0g0VFdnWGNGVGI3Q0NCZXNwNUwwZHB5VlAxMll6bnhIYWwxejBwMFRpS3c5ZA?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UX 研究/趨勢」；近 3 天發布"
+      "date": "2026-12-29T13:23:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUVlZjMzSWY1TENRNHdJY01zTkRXeGotWEo1aGxWQnNVZTFHRHFRcGQ2NExBMWRpVk84R0ktQUVsSDZBTUU3YmZmWnlKamszNDlnLUlwZURsNGQxeDA5TzRqZ1JPTGpTdVRKQk83dkFhaTMzTXAtR3psNFBuLVlHRkJaN1Q4cFlPYjlNUThnNEVhOXc5MlFxOFNCclAwN1Zxbk41aFFGLUJYVXc?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     }
   ]
 }
