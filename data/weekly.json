@@ -1,41 +1,49 @@
 {
-  "generated_at": "2026-12-31T07:45:54.514582",
+  "generated_at": "2027-01-01T07:57:07.845248",
   "window_days": 7,
-  "total": 154,
-  "priority_count": 30,
+  "total": 148,
+  "priority_count": 34,
   "by_system": {
-    "TECH": 65,
-    "CRM": 72,
-    "PMS": 11,
-    "FBM": 7
+    "TECH": 61,
+    "CRM": 67,
+    "PMS": 15,
+    "FBM": 6
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 47
+      "count": 40
     },
     {
       "brand": "Salesforce",
-      "count": 19
+      "count": 22
     },
     {
       "brand": "Zoho CRM",
-      "count": 11
+      "count": 10
     },
     {
-      "brand": "OpenTable",
-      "count": 3
+      "brand": "Guesty",
+      "count": 4
     },
     {
       "brand": "Mews",
-      "count": 2
+      "count": 3
+    },
+    {
+      "brand": "inline",
+      "count": 3
     },
     {
       "brand": "tripla",
       "count": 2
     },
     {
-      "brand": "inline",
+      "brand": "OpenTable",
+      "count": 2
+    },
+    {
+      "brand": "Cloudbeds",
       "count": 2
     }
   ],
@@ -46,15 +54,15 @@
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 58
+      "count": 60
     },
     {
       "type": "P01 競品與產品更新",
-      "count": 22
+      "count": 16
     },
     {
       "type": "T01 前端與 API 基礎",
-      "count": 16
+      "count": 14
     },
     {
       "type": "T02 產品架構與資料模型",
@@ -69,51 +77,51 @@
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 43
+      "count": 41
     },
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 36
+      "count": 37
     },
     {
       "system": "CRM",
       "type": "A01 AI 工具與工作流",
-      "count": 20
+      "count": 21
     },
     {
       "system": "TECH",
       "type": "P01 競品與產品更新",
-      "count": 15
-    },
-    {
-      "system": "TECH",
-      "type": "T01 前端與 API 基礎",
-      "count": 14
-    },
-    {
-      "system": "TECH",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 11
+      "count": 12
     },
     {
       "system": "PMS",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 8
+      "count": 12
     },
     {
-      "system": "CRM",
-      "type": "P01 競品與產品更新",
-      "count": 7
+      "system": "TECH",
+      "type": "T01 前端與 API 基礎",
+      "count": 12
+    },
+    {
+      "system": "TECH",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 10
     },
     {
       "system": "FBM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 6
+      "count": 5
     },
     {
       "system": "CRM",
-      "type": "U01 UI/UX 設計案例",
+      "type": "P01 競品與產品更新",
+      "count": 4
+    },
+    {
+      "system": "TECH",
+      "type": "T02 產品架構與資料模型",
       "count": 3
     }
   ],
@@ -121,7 +129,7 @@
     {
       "id": "art_4cd1470dd6",
       "title": "Salesforce Releases AI Acceptable Use Policy - TechRepublic",
-      "score": 91,
+      "score": 89,
       "source": "Salesforce",
       "brands": [
         "Salesforce"
@@ -154,7 +162,7 @@
     {
       "id": "art_a5b693ed21",
       "title": "Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity",
-      "score": 84,
+      "score": 82,
       "source": "BRAND/Salesforce",
       "brands": [
         "Salesforce"
@@ -168,8 +176,8 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
     },
     {
-      "id": "art_bc44b37b4d",
-      "title": "Benioff Halves Nothing: Salesforce CEO Uses AI Agent to Unfollow All of X Except Musk - BigGo Finance",
+      "id": "art_cd68ee7026",
+      "title": "Salesforce outlines plans for agentic AI safety, testing - TechTarget",
       "score": 81,
       "source": "Salesforce",
       "brands": [
@@ -178,8 +186,8 @@
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-29T15:30:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GWFBlbEVSLTNLNTZIUjktM2hOU2g2N0Q2QXFIOGxVVElRSUtnZ1NaZkVZOXI4dzRwWDNOWXltckdPbHBYOGoxa3BOdlZMSEl0a21HUzZGUW1Rb3VBMkNfSlI2LVViTmtXZVRDTHh4bjR1NDBpM0E?oc=5",
+      "date": "2026-12-31T14:21:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnVvM19WSFVKcXhXZUp2ZUpwRHk4alNBV0pfbGVobi1fY0VMemdZWVNuYTgyTlk4djhxNFdMVjdUUkhWa2dEdlhMbXFVcFZ2S0NUd1VOdGc3U2NVOVAwZ0JVTmVZWjNxVTB1ZFh5ZVFpZWYwZFBLZU1jTDhZNUNXc21yTFhOVHRZM01HN29KUzlObC04ai1Mbm01Yw?oc=5",
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
