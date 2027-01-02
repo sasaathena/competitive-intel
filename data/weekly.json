@@ -1,41 +1,41 @@
 {
-  "generated_at": "2027-01-01T07:57:07.845248",
+  "generated_at": "2027-01-02T07:34:18.848778",
   "window_days": 7,
-  "total": 148,
-  "priority_count": 34,
+  "total": 158,
+  "priority_count": 36,
   "by_system": {
-    "TECH": 61,
-    "CRM": 67,
+    "TECH": 58,
+    "CRM": 73,
     "PMS": 15,
-    "FBM": 6
+    "FBM": 13
   },
   "top_brands": [
     {
       "brand": "HubSpot",
-      "count": 40
+      "count": 43
     },
     {
       "brand": "Salesforce",
-      "count": 22
+      "count": 25
     },
     {
       "brand": "Zoho CRM",
       "count": 10
     },
     {
+      "brand": "Resy",
+      "count": 8
+    },
+    {
       "brand": "Guesty",
-      "count": 4
-    },
-    {
-      "brand": "Mews",
-      "count": 3
-    },
-    {
-      "brand": "inline",
       "count": 3
     },
     {
       "brand": "tripla",
+      "count": 3
+    },
+    {
+      "brand": "Hostaway",
       "count": 2
     },
     {
@@ -43,30 +43,34 @@
       "count": 2
     },
     {
-      "brand": "Cloudbeds",
+      "brand": "Mews",
+      "count": 2
+    },
+    {
+      "brand": "inline",
       "count": 2
     }
   ],
   "top_types": [
     {
       "type": "U02 UX 研究與設計趨勢",
-      "count": 68
+      "count": 81
     },
     {
       "type": "A01 AI 工具與工作流",
-      "count": 60
-    },
-    {
-      "type": "P01 競品與產品更新",
-      "count": 16
+      "count": 53
     },
     {
       "type": "T01 前端與 API 基礎",
+      "count": 17
+    },
+    {
+      "type": "P01 競品與產品更新",
       "count": 14
     },
     {
       "type": "T02 產品架構與資料模型",
-      "count": 4
+      "count": 5
     },
     {
       "type": "U01 UI/UX 設計案例",
@@ -77,12 +81,12 @@
     {
       "system": "CRM",
       "type": "U02 UX 研究與設計趨勢",
-      "count": 41
+      "count": 46
     },
     {
       "system": "TECH",
       "type": "A01 AI 工具與工作流",
-      "count": 37
+      "count": 30
     },
     {
       "system": "CRM",
@@ -91,8 +95,8 @@
     },
     {
       "system": "TECH",
-      "type": "P01 競品與產品更新",
-      "count": 12
+      "type": "T01 前端與 API 基礎",
+      "count": 13
     },
     {
       "system": "PMS",
@@ -100,52 +104,53 @@
       "count": 12
     },
     {
-      "system": "TECH",
-      "type": "T01 前端與 API 基礎",
+      "system": "FBM",
+      "type": "U02 UX 研究與設計趨勢",
       "count": 12
     },
     {
       "system": "TECH",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 10
-    },
-    {
-      "system": "FBM",
-      "type": "U02 UX 研究與設計趨勢",
-      "count": 5
-    },
-    {
-      "system": "CRM",
       "type": "P01 競品與產品更新",
-      "count": 4
+      "count": 11
+    },
+    {
+      "system": "TECH",
+      "type": "U02 UX 研究與設計趨勢",
+      "count": 11
     },
     {
       "system": "TECH",
       "type": "T02 產品架構與資料模型",
+      "count": 4
+    },
+    {
+      "system": "CRM",
+      "type": "U01 UI/UX 設計案例",
       "count": 3
     }
   ],
   "top_articles": [
     {
-      "id": "art_4cd1470dd6",
-      "title": "Salesforce Releases AI Acceptable Use Policy - TechRepublic",
-      "score": 89,
-      "source": "Salesforce",
+      "id": "art_175bafdd6c",
+      "title": "HubSpot vs Salesforce: Salesforce Is Cheaper Below 13 Seats (Year 1)",
+      "score": 84,
+      "source": "Medium-HubSpot",
       "brands": [
+        "HubSpot",
         "Salesforce"
       ],
       "types": [
-        "P01 競品與產品更新",
+        "U01 UI/UX 設計案例",
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-29T23:26:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2ItcWxKQWdPVWVFUzdmbjJ2WDBtdE1iRmpCZi1zX2x6aGdISWxqSGZ6dlJJRl9Bd1BpR2ZRZWtGU041b281VnFrU0JvVmNQQmVvWTlFODRJcUt1X1pwQ3dhV3dvS0dRcVBGS0lsSm1QaFl4YzRMVVIyTzhmS2NGZGdYWldMckE?oc=5",
-      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「競品/產品更新」；近 3 天發布"
+      "date": "2027-01-01T19:10:35+00:00",
+      "url": "https://medium.com/@skykey042/hubspot-vs-salesforce-salesforce-is-cheaper-below-13-seats-year-1-8c193eca1e1b?source=rss------hubspot-5",
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「UIUX 設計案例」；近 3 天發布"
     },
     {
       "id": "art_db6b85b8f6",
       "title": "How to build AI agents without coding",
-      "score": 84,
+      "score": 82,
       "source": "BRAND/HubSpot·Marketing",
       "brands": [
         "HubSpot"
@@ -157,7 +162,7 @@
       ],
       "date": "2026-12-28T14:10:02+00:00",
       "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 3 天發布"
+      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「競品/產品更新」；近 1 週發布"
     },
     {
       "id": "art_a5b693ed21",
@@ -191,20 +196,19 @@
       "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     },
     {
-      "id": "art_12ac82e8d5",
-      "title": "Guide to AI CRMs for Small Businesses - Salesforce",
+      "id": "art_bc4dc69a8d",
+      "title": "Enterprise AI Front Doors: Microsoft, Salesforce, Google, ServiceNow and OpenAI Compared - Windows Forum",
       "score": 81,
       "source": "Salesforce",
       "brands": [
-        "HubSpot",
         "Salesforce"
       ],
       "types": [
         "A01 AI 工具與工作流"
       ],
-      "date": "2026-12-31T02:39:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNTRpejlPNGI3aWRwMWRFeEV3OXVlNWxMQ0tneUFFMzB4d3lsNjhfcmJBaWhZMWZsY094YlJOYXF1ZnNDTDdiMTg0SUR0NUQzc05pX0ZWdHJxcjhCeUc3bVF6Yml6bzA?oc=5",
-      "recommendation_reason": "追蹤品牌 HubSpot 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
+      "date": "2027-01-01T18:52:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1BYTUVZNXFVcXQ2d2pRVjFMY1AxbUpiaUlJc2t6UVIybnBXT3JSblZ4NTdNd2g4aEltTE9mTTllOWVXQWhWYlo4VnYyY0NsNG1WYXVFblllVlgxWDl3N0dlZjlUZU8xbVBfdmdoOU9zMlpIalZjM1c3aFhadklrQXF1dWlYbXQtYjg2a2lxWE5YRVg2cnY1eXdDcmFTWG1kZ25vc0pNQmZPdEJmcC01eHJlVDNILTJmd1BDX1RUVQ?oc=5",
+      "recommendation_reason": "追蹤品牌 Salesforce 的更新；歸類於「AI 工具/工作流」；近 3 天發布"
     }
   ]
 }
